@@ -103,3 +103,7 @@ button { font: inherit; }
 .review-option { cursor: default; }
 .review-option:hover { transform: none; box-shadow: none; }
 @media (max-width: 700px) { .result-actions { display: grid; } .result-actions .primary-button, .result-actions .secondary-button { width: 100%; } }
+
+.history-navigation {
+  margin-top: 28px;
+}
