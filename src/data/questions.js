@@ -1,2607 +1,2004 @@
-// Banco normalizado del simulador: 200 preguntas
-// Distribución: 40 preguntas por cada uno de los 5 módulos
-// Compatible con: import { questions } from './data/questions'
+// Banco verificado desde bSI Examen v07-25.09
+// Respuestas correctas extraídas de los recuadros verdes del material fuente.
 
 export const questions = [
   {
-    "id": "BIM-001",
+    "id": "BSI-B1-001",
     "category": "Fundamentos BIM",
-    "question": "¿Qué describe mejor BIM?",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 12,
+    "question": "El Modelo de Información del Proyecto (PIM) incluye:",
     "options": [
-      "Una aplicación de modelado 3D",
-      "Una representación digital compartida de un activo para apoyar decisiones",
-      "Un formato propietario",
-      "Una técnica de renderizado"
+      "Licencias de uso de aplicaciones informáticas BIM",
+      "La programación de entrega de información",
+      "El Plan de Ejecución BIM (BEP)",
+      "documentos (planos, informes, manuales)"
     ],
-    "correctAnswer": 1,
-    "explanation": "BIM facilita diseño, construcción y operación mediante una representación digital compartida."
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: documentos (planos, informes, manuales).",
+    "verified": true
   },
   {
-    "id": "BIM-002",
-    "category": "Gestión de la información",
-    "question": "¿Qué incluye el PIM?",
+    "id": "BSI-B1-002",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 12,
+    "question": "Conforme a la ISO 19650-1, el Modelo de Información del Proyecto (PIM) incluye:",
     "options": [
-      "Licencias de software",
-      "Solo modelos geométricos",
-      "Documentos como planos, informes y manuales",
-      "Solo el BEP"
+      "información geométrica",
+      "conectores de calidad",
+      "protocolos de intercambio",
+      "comunicación por correo electrónico"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: información geométrica.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-003",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 12,
+    "question": "Un Modelo de información de la construcción:",
+    "options": [
+      "se utiliza fundamentalmente para visualización",
+      "solo se utiliza durante la fase de operación",
+      "contiene información del proyecto",
+      "siempre se guarda en el escritorio"
     ],
     "correctAnswer": 2,
-    "explanation": "El Modelo de Información del Proyecto incluye modelos, datos y documentación del proyecto."
+    "explanation": "Según el material de examen, la respuesta correcta es: contiene información del proyecto.",
+    "verified": true
   },
   {
-    "id": "BIM-003",
-    "category": "Gestión de la información",
-    "question": "¿Qué significa AIM?",
+    "id": "BSI-B1-004",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 13,
+    "question": "El acrónimo AIM significa:",
     "options": [
+      "Gestión (Management) asistida de la Información",
       "Modelo de Información del Activo",
       "Mantenimiento Automatizado del Inventario",
-      "Administración Integrada del Modelo",
-      "Análisis de Información del Modelo"
-    ],
-    "correctAnswer": 0,
-    "explanation": "AIM significa Modelo de Información del Activo y se utiliza principalmente durante la operación."
-  },
-  {
-    "id": "BIM-004",
-    "category": "Gestión de la información",
-    "question": "Según ISO 19650-1, la Etapa 1 utiliza principalmente:",
-    "options": [
-      "2D y 3D",
-      "Solo openBIM",
-      "Modelos federados",
-      "Gemelos digitales"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La Etapa 1 se asocia al trabajo 2D y 3D con gestión de información limitada."
-  },
-  {
-    "id": "BIM-005",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué caracteriza la Etapa 2 de madurez?",
-    "options": [
-      "Solo CAD 2D",
-      "Aplicación de ISO 19650-1 y 2 y funciones de gestión de información",
-      "Un único software obligatorio",
-      "Ausencia de CDE"
+      "Gestión (Management) de la Información del Activo"
     ],
     "correctAnswer": 1,
-    "explanation": "La Etapa 2 incorpora modelos coordinados y funciones formales de gestión de información."
+    "explanation": "Según el material de examen, la respuesta correcta es: Modelo de Información del Activo.",
+    "verified": true
   },
   {
-    "id": "BIM-006",
+    "id": "BSI-B1-005",
     "category": "Fundamentos BIM",
-    "question": "¿Qué es LOD?",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 13,
+    "question": "Conforme a la ISO 19650-1, la Etapa BIM 1 (Nivel) hace referencia al nivel de madurez en el cual:",
     "options": [
+      "Se trabaja con OpenBIM",
+      "Se trabaja de forma colaborativa con varios modelos de información",
+      "Los proyectos BIM utilizan solo una aplicación informática",
+      "Se utiliza 2D y 3D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: Se utiliza 2D y 3D.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-006",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 13,
+    "question": "Un Modelo de Información del Activo se utiliza:",
+    "options": [
+      "Para planificación previa y estudios de viabilidad",
+      "En la fase de construcción de un proyecto",
+      "en la fase de operaciones de un proyecto",
+      "Para actualizar el modelo de forma semi-automática"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: en la fase de operaciones de un proyecto.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-007",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 14,
+    "question": "La adopción de BIM ha avanzado debido a:",
+    "options": [
+      "La amenaza de las pandemias.",
+      "Una mayor conciencia de la ineficacia del sector de la construcción.",
+      "El aumento de los tipos hipotecarios.",
+      "El calentamiento global."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Según el material de examen, la respuesta correcta es: Una mayor conciencia de la ineficacia del sector de la construcción..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-008",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 14,
+    "question": "El diagrama de madurez de la gestión de la información de acuerdo con la norma ISO 19650-1 ilustra el uso de un entorno de datos común en la:",
+    "options": [
+      "capa de negocio.",
+      "capa de estándares.",
+      "capa de información.",
+      "capa tecnológica."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: capa tecnológica..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-009",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 14,
+    "question": "En comparación con otras industrias, la industria de la construcción sufre:",
+    "options": [
+      "demasiada estandarización industrial",
+      "productividad alta",
+      "un alto grado de fragmentación",
+      "demasiada dependencia de los fabricantes de software"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: un alto grado de fragmentación.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-010",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 15,
+    "question": "Según la ISO 19650, la etapa 2 de BIM se refiere a un nivel de madurez en el que:",
+    "options": [
+      "las funciones de gestión de la información deben ser consideradas.",
+      "Los modelos 3D son un entregable primordial.",
+      "Deben utilizarse los estándares de OpenBIM®.",
+      "todas las partes deben utilizar un determinado tipo de software."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: las funciones de gestión de la información deben ser consideradas..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-011",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 15,
+    "question": "Durante la fase de operaciones del ciclo de vida de un activo, el modelo BIM puede modificarse como resultado de un:",
+    "options": [
+      "cambio en el liderazgo.",
+      "inversión financiera.",
+      "evento desencadenante.",
+      "incendio."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: evento desencadenante..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-012",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 15,
+    "question": "Conforme a la ISO 19650, el Modelo de Información del Activo (AIM) incluye:",
+    "options": [
+      "Requisitos de intercambio de información",
+      "Requisitos de información del proyecto",
+      "información alfanumérica",
+      "Los requisitos de información del promotor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: información alfanumérica.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-013",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 16,
+    "question": "El diagrama de flujo de trabajo que ilustra la creación de información a lo largo del desarrollo de un proyecto según la norma ISO 19650-1 se conoce como:",
+    "options": [
+      "Diagrama de Entrega de Proyecto.",
+      "Flujo de Desarrollo de la información.",
+      "Ciclo de entrega de la información.",
+      "Programa de Distribución de la Documentación."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Ciclo de entrega de la información..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-014",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 16,
+    "question": "Conforme a la ISO 19650, la Etapa BIM 2 (Nivel) hace referencia al nivel de madurez en el cual:",
+    "options": [
+      "La información 2D es un entregable fundamental",
+      "Se aplican las normas ISO 19650-1 e ISO 19650-2 y cualquier anexo nacional",
+      "Se trabaja con CAD 2D tradicional",
+      "Los proyectos BIM utilizan al menos dos aplicaciones informáticas diferentes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Según el material de examen, la respuesta correcta es: Se aplican las normas ISO 19650-1 e ISO 19650-2 y cualquier anexo nacional.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-015",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 16,
+    "question": "Según la norma ISO 19650 para evitar procesos deficientes en los proyectos:",
+    "options": [
+      "Hay que aplicar los principios de \"lean construction\"",
+      "Cada participante en el proyecto debe crear su propio OIR.",
+      "Todas las partes pueden utilizar formatos de datos abiertos para entregar la información.",
+      "La fase de diseño debe eliminarse."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Todas las partes pueden utilizar formatos de datos abiertos para entregar la información..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B1-016",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 17,
+    "question": "La abreviación LOD se refiere a:",
+    "options": [
+      "Level of Design",
       "Level of Data",
       "Level of Drawing",
-      "Level of Development",
-      "List of Documents"
+      "Level of Development"
     ],
-    "correctAnswer": 2,
-    "explanation": "LOD es Level of Development, el grado de desarrollo de un elemento del modelo."
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: Level of Development.",
+    "verified": true
   },
   {
-    "id": "BIM-007",
+    "id": "BSI-B1-017",
     "category": "Fundamentos BIM",
-    "question": "¿Qué permite el LOD a los autores?",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 17,
+    "question": "Level of Development (LOD) se refiere a:",
     "options": [
-      "Definir para qué pueden utilizarse sus modelos",
-      "Restringir automáticamente accesos",
-      "Eliminar requisitos",
-      "Convertir cualquier archivo a IFC"
+      "el nivel de datos de un modelo.",
+      "el nivel de información de un modelo.",
+      "el nivel de modelado 3D",
+      "el nivel de exhaustividad con el que se desarrolla un elemento del modelo."
     ],
-    "correctAnswer": 0,
-    "explanation": "Permite comunicar la utilidad y las limitaciones de los elementos modelados."
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: el nivel de exhaustividad con el que se desarrolla un elemento del modelo..",
+    "verified": true
   },
   {
-    "id": "BIM-008",
-    "category": "Gestión de la información",
-    "question": "¿Qué puede modificar el AIM durante la operación?",
-    "options": [
-      "Un evento desencadenante",
-      "Un cambio de color",
-      "Una reunión comercial",
-      "Una licencia CAD"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los eventos desencadenantes pueden iniciar actividades operativas y modificar el modelo de información."
-  },
-  {
-    "id": "BIM-009",
+    "id": "BSI-B1-018",
     "category": "Fundamentos BIM",
-    "question": "¿Cómo se denomina una colección coordinada de modelos?",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 17,
+    "question": "Las actividades operacionales y de mantenimiento se inician a partir de que:",
     "options": [
-      "Modelo aislado",
-      "Modelo federado",
-      "Modelo renderizado",
-      "Modelo propietario"
+      "Problemas de entrega de proyectos.",
+      "Eventos desencadenantes.",
+      "Procesos de construcción.",
+      "Decisiones de diseño."
     ],
     "correctAnswer": 1,
-    "explanation": "Un modelo federado reúne varios modelos de información coordinados."
+    "explanation": "Según el material de examen, la respuesta correcta es: Eventos desencadenantes..",
+    "verified": true
   },
   {
-    "id": "BIM-010",
+    "id": "BSI-B1-019",
     "category": "Fundamentos BIM",
-    "question": "¿Por qué avanzó la adopción de BIM?",
+    "block": 1,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 18,
+    "question": "En la capa de información del diagrama de madurez de la norma ISO 19650-1 se describe una colección de múltiples modelos como:",
     "options": [
-      "Por una mayor conciencia de la ineficacia del sector",
-      "Por eliminar todos los contratos",
-      "Por el aumento de renders",
-      "Por sustituir la construcción"
+      "Modelos de información federados.",
+      "Cotejados.",
+      "Agrupados.",
+      "En colaboración."
     ],
     "correctAnswer": 0,
-    "explanation": "La fragmentación y los problemas de productividad impulsaron la adopción de BIM."
+    "explanation": "Según el material de examen, la respuesta correcta es: Modelos de información federados..",
+    "verified": true
   },
   {
-    "id": "BIM-011",
-    "category": "Implantación BIM",
-    "question": "La colaboración digital ayuda a:",
-    "options": [
-      "Entregar la información correcta a la persona adecuada en el momento oportuno",
-      "Eliminar todos los agentes",
-      "Trabajar sin requisitos",
-      "Evitar cualquier reunión"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Su objetivo es mejorar el flujo de información y la toma de decisiones."
-  },
-  {
-    "id": "BIM-012",
+    "id": "BSI-B1-020",
     "category": "Fundamentos BIM",
-    "question": "¿Durante qué periodo puede utilizarse BIM?",
+    "block": 1,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 18,
+    "question": "El Nivel de Desarrollo permite a los autores de los modelos:",
     "options": [
-      "Solo diseño",
-      "Solo construcción",
-      "Durante todo el ciclo de vida",
-      "Solo operación"
+      "restringir quien puede ver los elementos modelados.",
+      "definir para qué pueden servir sus modelos.",
+      "reutilizar los modelos entre proyectos.",
+      "prevenir la reutilización no planificada de información."
     ],
-    "correctAnswer": 2,
-    "explanation": "BIM aporta valor desde la planificación hasta la operación y el fin de vida."
+    "correctAnswer": 1,
+    "explanation": "Según el material de examen, la respuesta correcta es: definir para qué pueden servir sus modelos..",
+    "verified": true
   },
   {
-    "id": "BIM-013",
+    "id": "BSI-B1-021",
+    "category": "Fundamentos BIM",
+    "block": 1,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 18,
+    "question": "El valor estratégico del Modelo de Información del Activo (AIM) incluye:",
+    "options": [
+      "las remodelaciones arquitectónica inminentes.",
+      "los costes del mantenimiento del activo e información del propietario del mismo.",
+      "las estrategias para una venta rápida de los activos.",
+      "los contratos de alquiler a corto plazo. ;"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Según el material de examen, la respuesta correcta es: los costes del mantenimiento del activo e información del propietario del mismo..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B2-001",
     "category": "Beneficios de BIM",
-    "question": "¿Qué puede ayudar a predecir retrasos?",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 20,
+    "question": "La Colaboración digital:",
     "options": [
-      "IFC por sí solo",
-      "Planificación 4D basada en modelos",
-      "Presupuestos más ajustados",
-      "Más correos electrónicos"
+      "proporciona más opciones de diseño",
+      "ayuda a entregar la información correcta a la gente apropiada en el momento adecuado",
+      "Significa trabajar sin papeles",
+      "depende de las reuniones virtuales"
     ],
     "correctAnswer": 1,
-    "explanation": "BIM 4D vincula el modelo con el tiempo para analizar la planificación."
+    "explanation": "Según el material de examen, la respuesta correcta es: ayuda a entregar la información correcta a la gente apropiada en el momento adecuado.",
+    "verified": true
   },
   {
-    "id": "BIM-014",
-    "category": "Implantación BIM",
-    "question": "¿Qué reduce la colaboración BIM?",
-    "options": [
-      "La variedad arquitectónica",
-      "La fragmentación de los flujos de trabajo",
-      "La información disponible",
-      "La responsabilidad"
-    ],
-    "correctAnswer": 1,
-    "explanation": "La colaboración integra procesos y reduce silos de información."
-  },
-  {
-    "id": "BIM-015",
+    "id": "BSI-B2-002",
     "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta BIM a propietarios y operadores?",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 20,
+    "question": "BIM puede utilizarse:",
     "options": [
-      "Elimina el mantenimiento",
-      "Integra requisitos operacionales desde fases tempranas",
-      "Elimina aprobaciones",
-      "Obliga a usar un proveedor"
+      "solo si la autoridad reguladora utiliza usa una plataforma digital de licencias y permisos",
+      "durante todo el ciclo de vida de un activo",
+      "solo si es un requisito",
+      "solo como inversión en investigación y desarrollo"
     ],
     "correctAnswer": 1,
-    "explanation": "Incorporar requisitos operacionales en diseño mejora el valor durante la operación."
+    "explanation": "Según el material de examen, la respuesta correcta es: durante todo el ciclo de vida de un activo.",
+    "verified": true
   },
   {
-    "id": "BIM-016",
-    "category": "Gestión de la información",
-    "question": "¿Cómo se mitiga una mala gestión de información?",
+    "id": "BSI-B2-003",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 20,
+    "question": "BIM es:",
     "options": [
-      "Acelerando la obra",
-      "Con requisitos claramente definidos por el cliente",
-      "Eliminando coordinación",
-      "Usando solo PDF"
+      "una campaña de marketing de una aplicación informática",
+      "cualquier método de trabajar digitalmente",
+      "una aplicación informática para el modelado 3D",
+      "una representación digital de un activo"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: una representación digital de un activo.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B2-004",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 21,
+    "question": "La Colaboración digital:",
+    "options": [
+      "facilita una mejor toma de decisiones",
+      "usar los mismos estándares en todo el proyecto",
+      "requiere reuniones presenciales de coordinación de forma regular",
+      "requiere que todos trabajen en el mismo modelo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: facilita una mejor toma de decisiones.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B2-005",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 21,
+    "question": "Se pueden predecir posibles retrasos en los proyectos de construcción mediante el uso de:",
+    "options": [
+      "presupuestos ajustados",
+      "Planificación basada en modelos (BIM 4D)",
+      "herramientas de programación agresiva",
+      "IFC"
     ],
     "correctAnswer": 1,
-    "explanation": "Los requisitos claros definen qué información se necesita, cuándo y para qué."
+    "explanation": "Según el material de examen, la respuesta correcta es: Planificación basada en modelos (BIM 4D).",
+    "verified": true
   },
   {
-    "id": "BIM-017",
-    "category": "Implantación BIM",
-    "question": "¿Qué debe evaluar una auditoría de servicios TI?",
+    "id": "BSI-B2-006",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 21,
+    "question": "Los retrasos en los proyectos pueden reducirse centrándose en:",
     "options": [
-      "Solo software 3D",
-      "Software, servidores y redes",
-      "Solo proveedores CDE",
-      "Solo planos 2D"
+      "presupuestos ajustados",
+      "mejorar la colaboración",
+      "programaciones agresivas",
+      "aumentar la gestión"
     ],
     "correctAnswer": 1,
-    "explanation": "La evaluación de capacidad tecnológica incluye infraestructura, software, servidores y redes."
+    "explanation": "Según el material de examen, la respuesta correcta es: mejorar la colaboración.",
+    "verified": true
   },
   {
-    "id": "BIM-018",
-    "category": "Gestión de la información",
-    "question": "¿Cómo debe entregarse la información?",
+    "id": "BSI-B2-007",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 22,
+    "question": "El BIM es de valor para los propietarios y operadores de edificios porque:",
     "options": [
-      "Por correos ad hoc",
-      "Cuando el autor quiera",
-      "Mediante intercambios predefinidos",
-      "Solo al final"
+      "elimina las actividades de mantenimiento",
+      "automatiza los procesos de diseño",
+      "integra los requisitos operacionales en la fase temprana de diseño",
+      "automatiza los procesos de construcción"
     ],
     "correctAnswer": 2,
-    "explanation": "Los intercambios deben planificarse conforme a los requisitos de información."
+    "explanation": "Según el material de examen, la respuesta correcta es: integra los requisitos operacionales en la fase temprana de diseño.",
+    "verified": true
   },
   {
-    "id": "BIM-019",
-    "category": "Gestión de la información",
-    "question": "¿Para qué proyecto es relevante un BEP?",
+    "id": "BSI-B2-008",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 22,
+    "question": "La colaboración dentro de un proyecto BIM reduce:",
     "options": [
-      "Solo proyectos complejos",
-      "Solo construcción",
-      "Para cualquier proyecto, adaptado a su complejidad",
-      "Solo diseño"
+      "la variedad arquitectónica",
+      "la cantidad de aplicaciones informáticas necesarias",
+      "la fragmentación de los flujos de trabajo",
+      "el número de reuniones del proyecto"
     ],
     "correctAnswer": 2,
-    "explanation": "El BEP organiza la ejecución BIM y debe ser proporcional a las necesidades del proyecto."
+    "explanation": "Según el material de examen, la respuesta correcta es: la fragmentación de los flujos de trabajo.",
+    "verified": true
   },
   {
-    "id": "BIM-020",
-    "category": "Gestión de la información",
-    "question": "¿Quién crea habitualmente los EIR iniciales?",
+    "id": "BSI-B2-009",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 22,
+    "question": "La Colaboración digital:",
     "options": [
-      "El adjudicador o alguien designado por él",
-      "Cada modelador",
-      "El proveedor de software",
-      "Solo el coordinador BIM"
+      "reduce la fragmentación de los flujos de trabajo",
+      "proporciona más opciones de diseño",
+      "requiere menos personas para trabajar en un proyecto",
+      "requiere más personas para trabajar en un proyecto"
     ],
     "correctAnswer": 0,
-    "explanation": "El adjudicador define los requisitos de intercambio de información."
+    "explanation": "Según el material de examen, la respuesta correcta es: reduce la fragmentación de los flujos de trabajo.",
+    "verified": true
   },
   {
-    "id": "BIM-021",
-    "category": "Gestión de la información",
-    "question": "¿Qué debe registrar un CDE?",
+    "id": "BSI-B2-010",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 23,
+    "question": "Los retrasos en los proyectos pueden reducirse centrándose en:",
     "options": [
-      "Solo la versión vigente",
-      "Cambios y revisiones de archivos",
-      "Solo modelos 3D",
-      "Únicamente correos"
+      "aumentar la gestión",
+      "programaciones agresivas",
+      "presupuestos ajustados",
+      "mejorar la colaboración"
     ],
-    "correctAnswer": 1,
-    "explanation": "El control de versiones y revisiones reduce el riesgo de usar información desactualizada."
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: mejorar la colaboración.",
+    "verified": true
   },
   {
-    "id": "BIM-022",
-    "category": "Gestión de la información",
-    "question": "¿Qué debe incluir un BEP?",
+    "id": "BSI-B2-011",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 23,
+    "question": "Una buena gestión de la información puede llevar a:",
     "options": [
-      "Flujos de coordinación e intercambio",
-      "La fecha de demolición únicamente",
-      "Solo licencias",
-      "Los OIR completos como sustituto"
+      "nuevas formas de trabajo digital",
+      "una mala toma de decisiones",
+      "reducir la efectividad",
+      "una mejor comunicación"
     ],
-    "correctAnswer": 0,
-    "explanation": "El BEP describe métodos, responsabilidades, coordinación e intercambio de información."
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: una mejor comunicación.",
+    "verified": true
   },
   {
-    "id": "BIM-023",
-    "category": "Implantación BIM",
-    "question": "¿Cómo puede evaluarse la capacidad BIM de la cadena de suministro?",
+    "id": "BSI-B2-012",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 23,
+    "question": "La mala gestión de la información puede mitigarse mediante:",
     "options": [
-      "Con cuestionarios de precalificación",
-      "Solo revisando finanzas",
-      "Con un test de dibujo",
-      "Comprobando que existe correo"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La aptitud y capacidad pueden evaluarse antes de adjudicar mediante cuestionarios o entrevistas."
-  },
-  {
-    "id": "BIM-024",
-    "category": "Gestión de la información",
-    "question": "¿Quién acuerda el BEP?",
-    "options": [
-      "Solo el adjudicador",
-      "Solo diseño",
-      "Las partes implicadas en la ejecución estratégica",
-      "Solo operaciones"
+      "la aplicación de la construcción modular.",
+      "eliminar las reuniones de coordinación.",
+      "requisitos de información claramente definidos por el cliente.",
+      "acelerar el calendario de construcción."
     ],
     "correctAnswer": 2,
-    "explanation": "El BEP requiere acuerdo y coordinación entre las partes relevantes."
+    "explanation": "Según el material de examen, la respuesta correcta es: requisitos de información claramente definidos por el cliente..",
+    "verified": true
   },
   {
-    "id": "BIM-025",
-    "category": "Gestión de la información",
-    "question": "¿Qué contiene el estado archivado de un CDE?",
+    "id": "BSI-B2-013",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 24,
+    "question": "Intercambios de información coherentes:",
     "options": [
-      "Trabajo en curso actual",
-      "Un diario o registro de información intercambiada",
-      "Solo archivos eliminados",
-      "Solo modelos nativos"
-    ],
-    "correctAnswer": 1,
-    "explanation": "El archivo conserva el historial y registro de los intercambios."
-  },
-  {
-    "id": "BIM-026",
-    "category": "Gestión de la información",
-    "question": "¿Qué debe indicar el MIDP?",
-    "options": [
-      "Quién entrega qué información y cuándo",
-      "Solo el software",
-      "El coste del edificio",
-      "Solo incidencias"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El plan maestro de entrega identifica responsables, contenidos y fechas."
-  },
-  {
-    "id": "BIM-027",
-    "category": "Gestión de la información",
-    "question": "¿Qué serie regula la gestión de información entre adjudicador y adjudicatarios?",
-    "options": [
-      "ISO 55000",
-      "ISO 41000",
-      "ISO 19650",
-      "ISO 12006 únicamente"
+      "pueden aumentar los costes del proyecto.",
+      "pueden llevar a un litigio.",
+      "puede mejorar en gran medida los procesos de diseño, construcción y explotación.",
+      "aumentan el riesgo del proyecto."
     ],
     "correctAnswer": 2,
-    "explanation": "La serie ISO 19650 establece conceptos y procesos de gestión de información BIM."
+    "explanation": "Según el material de examen, la respuesta correcta es: puede mejorar en gran medida los procesos de diseño, construcción y explotación..",
+    "verified": true
   },
   {
-    "id": "BIM-028",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué es IFC?",
+    "id": "BSI-B2-014",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 24,
+    "question": "BIM puede ayudar a los proyectos de construcción a:",
     "options": [
-      "Un estándar ISO abierto y neutral para intercambiar datos",
-      "Un software",
-      "Un sistema de correo",
-      "Un contrato"
+      "implementar condiciones de seguridad en la obra con el uso de la modelización logística de la obra en 3D.",
+      "permitir al equipo de diseño acceder a la obra",
+      "apoyar al cliente en la adjudicación de un equipo.",
+      "permitir a los profesionales del sector trabajar de forma aislada."
     ],
     "correctAnswer": 0,
-    "explanation": "IFC permite intercambiar información del entorno construido entre aplicaciones."
+    "explanation": "Según el material de examen, la respuesta correcta es: implementar condiciones de seguridad en la obra con el uso de la modelización logística de la obra en 3D..",
+    "verified": true
   },
   {
-    "id": "BIM-029",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Para qué se usa principalmente IFC?",
+    "id": "BSI-B2-015",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 24,
+    "question": "La evaluación y disponibilidad de los servicios de tecnología de la información puede incluir:",
     "options": [
-      "Editar geometría nativa",
-      "Coordinar modelos e intercambiar información",
-      "Gestionar nóminas",
-      "Crear contratos"
+      "una propuesta de lista de software de modelado 3D.",
+      "una propuesta de lista sobre cómo crear la información en 2D.",
+      "una auditoría y análisis de capacidad de la infraestructura de software, servidores y redes.",
+      "una propuesta de lista de proveedores de CDE."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: una auditoría y análisis de capacidad de la infraestructura de software, servidores y redes..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B2-016",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 25,
+    "question": "\"Los beneficios de BIM para los propietarios y operadores incluyen:",
+    "options": [
+      "Eliminación de los procesos de aprobación del desarrollo.",
+      "Equipos de proyecto ms pequeños.",
+      "Reducción del tiempo de entrega.",
+      "Requisitos de software reducido"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Reducción del tiempo de entrega..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B2-017",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 25,
+    "question": "\"Los beneficios de BIM para los propietarios y operadores incluyen:",
+    "options": [
+      "Menores costes de mantenimiento.",
+      "Equipos de proyecto ms pequeños.",
+      "Diseño automatizado.",
+      "Eliminación de los requisitos de mantenimiento."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: Menores costes de mantenimiento..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B2-018",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 25,
+    "question": "Hay que entregar la información del proyecto:",
+    "options": [
+      "Como y cuando la parte que entrega lo considere oportuno.",
+      "Sólo cuando se le pida.",
+      "Mediante el envío de correos electrónicos \"ad-hoc“.",
+      "Mediante intercambios de información predefinidos."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: Mediante intercambios de información predefinidos..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B2-019",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 26,
+    "question": "Un beneficio común del uso de BIM por parte de los propietarios del sector público es que:",
+    "options": [
+      "limita la adaptación a la tecnología.",
+      "se concentra en los beneficios económicos a corto plazo.",
+      "disminuye la participación ciudadana.",
+      "ayuda al desarrollo económico y la sostenibilidad."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: ayuda al desarrollo económico y la sostenibilidad..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B2-020",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 26,
+    "question": "Es necesaria una definición clara de las funciones de gestión de la información porque:",
+    "options": [
+      "las tareas del proyecto no varían en función del rol.",
+      "todos los miembros del equipo necesitan la misma información.",
+      "cada agente tiene un nivel de responsabilidad diferente.",
+      "las herramientas digitales no son capaces de gestionar el acceso."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: cada agente tiene un nivel de responsabilidad diferente..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B2-021",
+    "category": "Beneficios de BIM",
+    "block": 2,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 26,
+    "question": "Conforme a la ISO 19650, para evitar procesos deficientes en los proyectos:",
+    "options": [
+      "todos los agentes deben aplicar los principios de la ISO 19650.",
+      "deben aplicarse principios de entrega \"justo a tiempo\".",
+      "cada participante del proyecto debe crear su propio EIR.",
+      "todos los agentes deben usar modelos 3D."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: todos los agentes deben aplicar los principios de la ISO 19650..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-001",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 28,
+    "question": "Un Plan de Ejecución BIM (BEP) es relevante:",
+    "options": [
+      "Solo para la fase de construcción del proyecto",
+      "Para cualquier proyecto, sin importar su nivel de complejidad",
+      "Solo para proyectos complejos",
+      "Solo para la fase de diseño del proyecto"
     ],
     "correctAnswer": 1,
-    "explanation": "IFC apoya coordinación, intercambio y conservación de información a largo plazo."
+    "explanation": "Según el material de examen, la respuesta correcta es: Para cualquier proyecto, sin importar su nivel de complejidad.",
+    "verified": true
   },
   {
-    "id": "BIM-030",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué es una MVD?",
+    "id": "BSI-B3-002",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 28,
+    "question": "Una plataforma colaborativa de intercambio debe proporcionar:",
     "options": [
-      "Una alternativa a IFC",
-      "Un subconjunto o vista filtrada del esquema IFC",
-      "Un programa de modelado",
-      "Un contrato digital"
+      "Funcionalidades de detección de interferencias y de generación de informes",
+      "Estimación de costes en base al modelo",
+      "Oportunidades para reducir los costes del proyecto",
+      "Claridad en las comunicaciones"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: Claridad en las comunicaciones.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-003",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 28,
+    "question": "Los Requisitos de Intercambio de Información (EIR) son creados habitualmente por:",
+    "options": [
+      "Gestores de activos",
+      "El propietario del edificio o infraestructura, o su representante",
+      "El coordinador BIM",
+      "Cada participante del proyecto en su disciplina"
     ],
     "correctAnswer": 1,
-    "explanation": "Una Model View Definition selecciona la parte de IFC necesaria para un intercambio."
+    "explanation": "Según el material de examen, la respuesta correcta es: El propietario del edificio o infraestructura, o su representante.",
+    "verified": true
   },
   {
-    "id": "BIM-031",
+    "id": "BSI-B3-004",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 29,
+    "question": "Dentro de un Entorno Común de Datos (CDE):",
+    "options": [
+      "solo la versión actual de los documentos debe guardarse",
+      "los propietarios del activo solo tienen permisos de lectura",
+      "solo está disponible el modelo de información",
+      "los cambios y revisiones de los archivos deben ser registrados"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: los cambios y revisiones de los archivos deben ser registrados.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-005",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 29,
+    "question": "Un Plan de Ejecución BIM (BEP) debería incluir:",
+    "options": [
+      "Los Requisitos de Información de la Organización (OIR)",
+      "Procesos de control de calidad",
+      "una matriz de evaluación de aplicaciones informáticas",
+      "una evaluación de las competencias de todos los participantes en el proyecto"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Según el material de examen, la respuesta correcta es: Procesos de control de calidad.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-006",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 29,
+    "question": "¿Cual de los siguientes métodos permite evaluar las competencias BIM de la cadena de suministro?:",
+    "options": [
+      "Revisión de los registros financieros",
+      "Tests CAD",
+      "Disponer de alguna aplicación informática compatible con IFC",
+      "Cuestionarios de pre-calificación"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: Cuestionarios de pre-calificación.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-007",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 30,
+    "question": "Es importante reconocer la experiencia del BIM de los participantes en el proyecto para:",
+    "options": [
+      "definir los materiales de construcción",
+      "definir las responsabilidades en el proyecto",
+      "definir el número de entregas de información",
+      "elegir la plataforma de Entorno Común de Datos (CDE)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Según el material de examen, la respuesta correcta es: definir las responsabilidades en el proyecto.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-008",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 30,
+    "question": "El Plan de Ejecución BIM (BEP) se crea de acuerdo con:",
+    "options": [
+      "Los requisitos BIM del Proyecto",
+      "la fecha estimada de demolición",
+      "La experiencia BIM de los participantes en el proyecto",
+      "el desarrollo de la política de aprobaciones"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: Los requisitos BIM del Proyecto.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-009",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 30,
+    "question": "Un Plan de Ejecución BIM (BEP) debería incluir:",
+    "options": [
+      "una evaluación de las competencias de todos los participantes en el proyecto",
+      "una matriz de evaluación de aplicaciones informáticas",
+      "Flujos de trabajo de coordinación e intercambio del modelo",
+      "Los Requisitos de Información de la Organización (OIR)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Flujos de trabajo de coordinación e intercambio del modelo.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-010",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 31,
+    "question": "El BEP debe ser acordado por:",
+    "options": [
+      "solo el adjudicador",
+      "sólo el facility manager y el equipo de operaciones.",
+      "sólo el equipo de diseño.",
+      "todas las partes implicadas en la ejecución estratégica de un proyecto."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: todas las partes implicadas en la ejecución estratégica de un proyecto..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-011",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 31,
+    "question": "Un Plan de Ejecución BIM (BEP):",
+    "options": [
+      "no se requiere en proyectos openBIM®.",
+      "sustituye los Requisitos de Información sobre el Intercambio (EIR).",
+      "debería ser producido por el equipo de proyecto (adjudicatarios).",
+      "debería ser proporcionado por el cliente (Adjudicador)."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: debería ser producido por el equipo de proyecto (adjudicatarios)..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-012",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 31,
+    "question": "Uno de los principales aspectos de la metodología IDM es:",
+    "options": [
+      "un Plan de Ejecución BIM",
+      "los mapas de proceso",
+      "la definición de roles y responsabilidades",
+      "la certificación de software"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Según el material de examen, la respuesta correcta es: los mapas de proceso.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-013",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 32,
+    "question": "Según la norma ISO 19650-1 el estado archivado de un CDE contiene:",
+    "options": [
+      "un diario de toda la información intercambiada.",
+      "información sobre los trabajos en curso actuales.",
+      "registros de modelos y documentación.",
+      "información eliminada del proyecto"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: un diario de toda la información intercambiada..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-014",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": 2023,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 32,
+    "question": "EI riesgo de los modelos desactualizados puede reducirse:",
+    "options": [
+      "Mediante el envío de newsletters periódicos por correo electrónico.",
+      "listando todos los cambios y modificaciones.",
+      "mediante sistemas de control de versiones.",
+      "archivando periódicamente todos los datos del proyecto."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: mediante sistemas de control de versiones..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-015",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": 2023,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 32,
+    "question": "Un Plan de Ejecución BIM (BEP) es:",
+    "options": [
+      "Siempre es el primer punto de atención sobre cómo los consultores deben utilizar el software.",
+      "Actualizado a lo largo de las distintas fases de un proyecto.",
+      "Un documento estático.",
+      "Un estándar CAD."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Según el material de examen, la respuesta correcta es: Actualizado a lo largo de las distintas fases de un proyecto..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-016",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 33,
+    "question": "Los requisitos de intercambio de información (EIR) establecen:",
+    "options": [
+      "La especificación de los aspectos de gestión, comerciales y técnicos de la información de un proyecto.",
+      "Los objetivos estratégicos más amplios de una organización-",
+      "La especificación de la entrega de un activo construido",
+      "El proceso de entrega del proyecto."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: La especificación de los aspectos de gestión, comerciales y técnicos de la información de un proyecto..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-017",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 33,
+    "question": "Un plan de entrega de información debe (MIDP):",
+    "options": [
+      "Definir protocolos de detección de colisiones.",
+      "Ser creado por el adjudicador.",
+      "Indicar quién va a ser el responsable de entregar la información.",
+      "Automatizar tareas repetitivas."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Indicar quién va a ser el responsable de entregar la información..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-018",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 33,
+    "question": "Un plan de entrega de información debe (MIPD)",
+    "options": [
+      "Indicar qué información se va a entregar.",
+      "Reducir las emisiones de CO2",
+      "Definir los requisitos técnicos del CDE.",
+      "Ser creado por el adjudicador."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: Indicar qué información se va a entregar..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-019",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 34,
+    "question": "La falta de competencias BIM en el equipo del proyecto puede abordarse mejor especificando:",
+    "options": [
+      "Guías de modelado.",
+      "Bibliotecas de objetos.",
+      "Las aplicaciones informáticas.",
+      "Los requerimientos de formación."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: Los requerimientos de formación..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-020",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 34,
+    "question": "Un elemento central de un IDM es:",
+    "options": [
+      "Los requisitos de información de la organización.",
+      "Un tablero de gestión de incidencias.",
+      "Una definición de casos de uso.",
+      "El modelo de información del activo."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Una definición de casos de uso..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-021",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 34,
+    "question": "La última serie de normas que define como la información debe ser gestionada entre el adjudicador y los adjudicatarios es:",
+    "options": [
+      "La serie de BIM Nivel 2.",
+      "La serie ISO 55000.",
+      "La serie PAS 1192.",
+      "La serie ISO 19650."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: La serie ISO 19650..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-022",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 35,
+    "question": "Es necesaria una perspectiva social de la gestión de la información para:",
+    "options": [
+      "establecer y mantener la finalidad del activo o proyecto.",
+      "automatizar tareas repetitivas.",
+      "garantizar los intereses de la comunidad durante el ciclo de vida de los activos.",
+      "planificar y organizar el trabajo y movilizar los recursos adecuados."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: garantizar los intereses de la comunidad durante el ciclo de vida de los activos..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-023",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 35,
+    "question": "La planificación de la producción de información es responsabilidad de:",
+    "options": [
+      "el Adjudicatario Principal y cada Adjudicatario.",
+      "personal no-técnico.",
+      "consultores externos.",
+      "solo el project manager."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: el Adjudicatario Principal y cada Adjudicatario..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B3-024",
+    "category": "Gestión de la información",
+    "block": 3,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 35,
+    "question": "Los Requisitos de Intercambio de Información (EIR) iniciales:",
+    "options": [
+      "son elaborados por el Adjudicador (por ejemplo el cliente), o por un alguien designado por él.",
+      "son elaborados por el Adjudicatario (por ejemplo un arquitecto).",
+      "son elaborados por el equipo de desarrollo.",
+      "son parte del Entorno Común de Datos (CDE)."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: son elaborados por el Adjudicador (por ejemplo el cliente), o por un alguien designado por él..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-001",
     "category": "openBIM y buildingSMART",
-    "question": "¿Qué es BCF?",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 37,
+    "question": "El bSDD puede ser usado para:",
+    "options": [
+      "Facilitar la comunicación en obra",
+      "Traducir documentos de contrato",
+      "Identificar universalmente objetos y parámetros de objetos",
+      "Redactar documentos de licitación"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Identificar universalmente objetos y parámetros de objetos.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-002",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 37,
+    "question": "La versión IFC actualmente en uso incluye:",
+    "options": [
+      "IFC 6",
+      "IFC 3",
+      "IFC 2x3",
+      "IFC 5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: IFC 2x3.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-003",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 37,
+    "question": "El IFC puede generarse como:",
+    "options": [
+      "DWG",
+      "XLS",
+      "PDF",
+      "XML"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: XML.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-004",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 38,
+    "question": "IFC es:",
+    "options": [
+      "Un estándar ISO",
+      "Un lenguaje de programación",
+      "Un formato de archivo",
+      "Un sistema de clasificación"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: Un estándar ISO.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-005",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 38,
+    "question": "Los usos previstos del IFC son:",
+    "options": [
+      "impresión de planos",
+      "edición de la geometría",
+      "redifusión de datos",
+      "coordinación de modelos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: coordinación de modelos.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-006",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 38,
+    "question": "buildingSMART representa:",
+    "options": [
+      "instituciones gubernamentales",
+      "software específico",
+      "el intercambio de estándares de código abierto",
+      "la simplificación del mundo del software"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: el intercambio de estándares de código abierto.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-007",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 39,
+    "question": "Los BCF's pueden verse y editarse en:",
+    "options": [
+      "MS Outlook",
+      "herramientas de coordinación",
+      "MS Excel",
+      "MS Access"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Según el material de examen, la respuesta correcta es: herramientas de coordinación.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-008",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 39,
+    "question": "openBIM implica:",
+    "options": [
+      "crear modelos en BCF",
+      "utilizar estándares de código abierto",
+      "el uso de estándares openBIM",
+      "crear modelos en IFC"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: el uso de estándares openBIM.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-009",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 39,
+    "question": "BCF es la abreviatura de:",
     "options": [
       "BIM Collaboration Format",
-      "Building Contract Form",
-      "Base Classification File",
-      "BIM Calculation Framework"
+      "La función del mejor de los casos",
+      "El Mejor Archivo de Comunicación",
+      "Archivo de Coordinación del Edificio"
     ],
     "correctAnswer": 0,
-    "explanation": "BCF permite comunicar incidencias basadas en modelos entre aplicaciones."
+    "explanation": "Según el material de examen, la respuesta correcta es: BIM Collaboration Format.",
+    "verified": true
   },
   {
-    "id": "BIM-032",
+    "id": "BSI-B4-010",
     "category": "openBIM y buildingSMART",
-    "question": "¿Dónde se editan normalmente los BCF?",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 40,
+    "question": "Un MVD es:",
     "options": [
-      "En herramientas de coordinación",
-      "Solo en hojas de cálculo",
-      "En un editor de texto obligatorio",
-      "En software financiero"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Las herramientas de coordinación gestionan incidencias BCF vinculadas al modelo."
-  },
-  {
-    "id": "BIM-033",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Para qué sirve bSDD?",
-    "options": [
-      "Identificar universalmente objetos y propiedades",
-      "Crear renders",
-      "Planificar costes",
-      "Sustituir IFC"
-    ],
-    "correctAnswer": 0,
-    "explanation": "buildingSMART Data Dictionary ofrece vocabularios y definiciones compartidas."
-  },
-  {
-    "id": "BIM-034",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué contiene bSDD?",
-    "options": [
-      "Una biblioteca de objetos y atributos",
-      "Solo proyectos terminados",
-      "Contratos tipo",
-      "Modelos geométricos completos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "bSDD estructura conceptos, objetos, propiedades y relaciones."
-  },
-  {
-    "id": "BIM-035",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué caracteriza openBIM?",
-    "options": [
-      "Un único proveedor",
-      "Colaboración neutral respecto a proveedores y estándares abiertos",
-      "Software gratuito obligatorio",
-      "Solo archivos IFC"
+      "una alternativa al IFC",
+      "un subconjunto del esquema de IFC",
+      "un plug-in para IFC",
+      "un lenguaje de programación"
     ],
     "correctAnswer": 1,
-    "explanation": "openBIM promueve flujos abiertos, interoperables y no propietarios."
+    "explanation": "Según el material de examen, la respuesta correcta es: un subconjunto del esquema de IFC.",
+    "verified": true
   },
   {
-    "id": "BIM-036",
+    "id": "BSI-B4-011",
     "category": "openBIM y buildingSMART",
-    "question": "¿Qué ventaja ofrece openBIM?",
-    "options": [
-      "Usar varias aplicaciones en un proyecto",
-      "Eliminar requisitos",
-      "Evitar la coordinación",
-      "Convertir todo en PDF"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Permite elegir herramientas diversas manteniendo intercambios interoperables."
-  },
-  {
-    "id": "BIM-037",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué es IDS?",
-    "options": [
-      "Una especificación interpretable por ordenador de requisitos de información",
-      "Un visor 3D",
-      "Un formato de render",
-      "Un contrato"
-    ],
-    "correctAnswer": 0,
-    "explanation": "IDS define objetos, clasificaciones, propiedades, valores y unidades requeridos."
-  },
-  {
-    "id": "BIM-038",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué hace openCDE?",
-    "options": [
-      "Conecta aplicaciones con CDE mediante APIs",
-      "Sustituye el CDE",
-      "Solo convierte IFC",
-      "Gestiona nóminas"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Las open APIs permiten compartir documentos desde distintas aplicaciones."
-  },
-  {
-    "id": "BIM-039",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué aporta el servicio UCM?",
-    "options": [
-      "Compartir casos de uso y mejores prácticas",
-      "Ocultar experiencias",
-      "Crear software propietario",
-      "Eliminar requisitos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Use Case Management hace accesibles casos de uso y prácticas del sector."
-  },
-  {
-    "id": "BIM-040",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué es IDM?",
-    "options": [
-      "Un manual que describe procesos y requisitos de intercambio",
-      "Un software",
-      "Un modelo geométrico",
-      "Un CDE"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Information Delivery Manual especifica procesos, participantes e información necesaria."
-  },
-  {
-    "id": "BIM-041",
-    "category": "Implantación BIM",
-    "question": "¿Qué riesgo existe si BIM no se alinea con la estrategia empresarial?",
-    "options": [
-      "Una inversión desperdiciada",
-      "Más interoperabilidad",
-      "Menor necesidad de formación",
-      "Eliminación de costes"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Sin alineación estratégica, la inversión puede no generar beneficios organizativos."
-  },
-  {
-    "id": "BIM-042",
-    "category": "Implantación BIM",
-    "question": "¿Qué beneficio organizativo aporta BIM?",
-    "options": [
-      "Racionalizar y mejorar procesos internos",
-      "Eliminar personal",
-      "Evitar colaboración",
-      "Suprimir mantenimiento"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La implantación debe mejorar procesos, información y toma de decisiones."
-  },
-  {
-    "id": "BIM-043",
-    "category": "Implantación BIM",
-    "question": "¿Qué reto habitual plantea adoptar BIM?",
-    "options": [
-      "Costes de software y formación",
-      "Exceso de estándares comunes",
-      "Ausencia de datos",
-      "Eliminación de cambios"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La tecnología, formación, capacidades y gestión del cambio son retos habituales."
-  },
-  {
-    "id": "BIM-044",
-    "category": "Implantación BIM",
-    "question": "¿Cómo puede medirse la madurez BIM?",
-    "options": [
-      "Evaluando capacidades de trabajadores y recursos",
-      "Solo por ingresos",
-      "Por número de renders",
-      "Por tamaño de oficina"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La evaluación combina personas, procesos, información y tecnología."
-  },
-  {
-    "id": "BIM-045",
-    "category": "Implantación BIM",
-    "question": "¿Qué debe aportar un plan estratégico BIM?",
-    "options": [
-      "Un punto de referencia para medir el progreso",
-      "Solo una lista de software",
-      "Una reducción automática de plantilla",
-      "Un modelo IFC"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La estrategia permite evaluar, alinear objetivos y mejorar la madurez."
-  },
-  {
-    "id": "BIM-046",
-    "category": "Implantación BIM",
-    "question": "¿Qué pueden incluir las normas de seguridad de datos?",
-    "options": [
-      "Gestión de derechos de acceso a servidores o nube",
-      "Copias solo en discos personales",
-      "Enviar modelos solo por email",
-      "Acceso libre universal"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El control de acceso es una medida básica de seguridad de información."
-  },
-  {
-    "id": "BIM-047",
-    "category": "Implantación BIM",
-    "question": "¿Qué debe hacerse con las medidas de seguridad?",
-    "options": [
-      "Probarlas para verificar que funcionan y están actualizadas",
-      "Probarlas solo tras una brecha",
-      "No revisarlas",
-      "Delegarlas al modelador"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Las medidas requieren pruebas y revisión continua."
-  },
-  {
-    "id": "BIM-048",
-    "category": "Implantación BIM",
-    "question": "¿Qué tres ámbitos se evalúan al implantar BIM?",
-    "options": [
-      "Personas, procesos y tecnología",
-      "Diseño, color y render",
-      "Coste, venta y marketing",
-      "Correo, PDF y CAD"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La capacidad BIM depende del equilibrio entre personas, procesos y tecnología."
-  },
-  {
-    "id": "BIM-049",
-    "category": "Gestión de la información",
-    "question": "¿Qué función tiene el CDE?",
-    "options": [
-      "Ser la fuente acordada para reunir, gestionar y distribuir información",
-      "Guardar solo modelos finales",
-      "Sustituir el BEP",
-      "Eliminar responsabilidades"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El CDE aplica un procedimiento acordado para gestionar contenedores de información."
-  },
-  {
-    "id": "BIM-050",
-    "category": "Gestión de la información",
-    "question": "¿Quién conserva la responsabilidad sobre un contenedor en el CDE?",
-    "options": [
-      "La organización que lo produjo",
-      "El proveedor del CDE",
-      "Cualquier usuario",
-      "Nadie"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Compartir información en el CDE no transfiere automáticamente la responsabilidad de autoría."
-  },
-  {
-    "id": "BIM-051",
-    "category": "Gestión de la información",
-    "question": "¿Qué tipo de información puede incluir el PIM según ISO 19650?",
-    "options": [
-      "Información geométrica",
-      "Solo licencias",
-      "Correos electrónicos",
-      "Datos financieros privados"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El PIM puede contener información geométrica, alfanumérica y documentación."
-  },
-  {
-    "id": "BIM-052",
-    "category": "Fundamentos BIM",
-    "question": "¿Cuál es la finalidad principal de un modelo de información de la construcción?",
-    "options": [
-      "Contener información del proyecto o activo",
-      "Crear únicamente visualizaciones",
-      "Guardar archivos en el escritorio",
-      "Sustituir los contratos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Un modelo de información integra información relevante para apoyar procesos y decisiones."
-  },
-  {
-    "id": "BIM-053",
-    "category": "Fundamentos BIM",
-    "question": "¿En qué fase se utiliza principalmente el AIM?",
-    "options": [
-      "Operaciones",
-      "Solo diseño conceptual",
-      "Licitación exclusivamente",
-      "Fabricación de software"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El AIM apoya la gestión del activo durante la fase de operación."
-  },
-  {
-    "id": "BIM-054",
-    "category": "Implantación BIM",
-    "question": "¿Qué valor estratégico puede incluir el AIM?",
-    "options": [
-      "Costes de mantenimiento e información del propietario",
-      "Solo colores del modelo",
-      "Publicidad inmobiliaria",
-      "Licencias de modelado"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El AIM reúne información útil para operar, mantener y gestionar el activo."
-  },
-  {
-    "id": "BIM-055",
-    "category": "Gestión de la información",
-    "question": "¿Cómo se denomina el flujo de creación de información durante un proyecto?",
-    "options": [
-      "Ciclo de entrega de la información",
-      "Programa de marketing",
-      "Flujo CAD",
-      "Registro económico"
-    ],
-    "correctAnswer": 0,
-    "explanation": "ISO 19650 representa la producción e intercambio mediante el ciclo de entrega de información."
-  },
-  {
-    "id": "BIM-056",
-    "category": "Implantación BIM",
-    "question": "¿Qué inicia actividades de operación y mantenimiento?",
-    "options": [
-      "Eventos desencadenantes",
-      "Cambios estéticos",
-      "Reuniones semanales",
-      "Renders"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Un evento desencadenante puede generar nuevas necesidades de información y actuación."
-  },
-  {
-    "id": "BIM-057",
-    "category": "Gestión de la información",
-    "question": "¿Qué parte de ISO 19650 trata conceptos y principios?",
-    "options": [
-      "ISO 19650-1",
-      "ISO 19650-3",
-      "ISO 19650-5",
-      "ISO 19650-6"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La Parte 1 establece conceptos y principios."
-  },
-  {
-    "id": "BIM-058",
-    "category": "Gestión de la información",
-    "question": "¿Qué parte de ISO 19650 trata la fase de desarrollo?",
-    "options": [
-      "ISO 19650-2",
-      "ISO 19650-1",
-      "ISO 19650-4",
-      "ISO 19650-6"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La Parte 2 se aplica al proceso de gestión de información durante el desarrollo."
-  },
-  {
-    "id": "BIM-059",
-    "category": "Gestión de la información",
-    "question": "¿Qué parte de ISO 19650 trata la fase de operación?",
-    "options": [
-      "ISO 19650-3",
-      "ISO 19650-2",
-      "ISO 19650-4",
-      "ISO 19650-5"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La Parte 3 aborda la gestión de información durante la operación."
-  },
-  {
-    "id": "BIM-060",
-    "category": "Gestión de la información",
-    "question": "¿Qué parte de ISO 19650 se centra en el intercambio de información?",
-    "options": [
-      "ISO 19650-4",
-      "ISO 19650-1",
-      "ISO 19650-3",
-      "ISO 19650-6"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La Parte 4 desarrolla criterios y procesos para intercambios de información."
-  },
-  {
-    "id": "BIM-061",
-    "category": "Gestión de la información",
-    "question": "¿Qué parte de ISO 19650 se centra en seguridad de la información?",
-    "options": [
-      "ISO 19650-5",
-      "ISO 19650-2",
-      "ISO 19650-3",
-      "ISO 19650-4"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La Parte 5 define un enfoque de seguridad para la gestión de información."
-  },
-  {
-    "id": "BIM-062",
-    "category": "Gestión de la información",
-    "question": "¿Qué parte de ISO 19650 trata información de seguridad y salud?",
-    "options": [
-      "ISO 19650-6",
-      "ISO 19650-1",
-      "ISO 19650-2",
-      "ISO 19650-5"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La Parte 6 se ocupa de información de seguridad y salud."
-  },
-  {
-    "id": "BIM-063",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué problema caracteriza al sector tradicional de construcción?",
-    "options": [
-      "Alto grado de fragmentación",
-      "Exceso de productividad",
-      "Ausencia de agentes",
-      "Exceso de interoperabilidad"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La fragmentación provoca silos, mala comunicación y coordinación insuficiente."
-  },
-  {
-    "id": "BIM-064",
-    "category": "Implantación BIM",
-    "question": "¿Qué facilita una buena colaboración digital?",
-    "options": [
-      "Una mejor toma de decisiones",
-      "Eliminar responsabilidades",
-      "Trabajar sin requisitos",
-      "Usar un único modelo obligatorio"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Información fiable y oportuna mejora la toma de decisiones."
-  },
-  {
-    "id": "BIM-065",
-    "category": "Gestión de la información",
-    "question": "¿Qué pueden mejorar intercambios de información coherentes?",
-    "options": [
-      "Diseño, construcción y explotación",
-      "Solo renderizado",
-      "Solo contratación",
-      "Únicamente ventas"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La coherencia de los intercambios beneficia varias fases del ciclo de vida."
-  },
-  {
-    "id": "BIM-066",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio puede aportar BIM a los propietarios?",
-    "options": [
-      "Reducción del tiempo de entrega",
-      "Eliminar todas las aprobaciones",
-      "Eliminar mantenimiento",
-      "Evitar requisitos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La coordinación y planificación pueden reducir plazos de entrega."
-  },
-  {
-    "id": "BIM-067",
-    "category": "Implantación BIM",
-    "question": "¿Qué otro beneficio puede aportar BIM a los propietarios?",
-    "options": [
-      "Menores costes de mantenimiento",
-      "Más silos de información",
-      "Más documentación duplicada",
-      "Dependencia obligatoria"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Información estructurada y fiable puede reducir costes de operación y mantenimiento."
-  },
-  {
-    "id": "BIM-068",
-    "category": "Implantación BIM",
-    "question": "¿Cómo puede BIM apoyar la seguridad en obra?",
-    "options": [
-      "Mediante modelización logística 3D",
-      "Eliminando responsables",
-      "Usando solo hojas de cálculo",
-      "Evitando planificar"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La simulación logística ayuda a estudiar accesos, zonas y secuencias seguras."
-  },
-  {
-    "id": "BIM-069",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio público puede aportar BIM?",
-    "options": [
-      "Desarrollo económico y sostenibilidad",
-      "Menor participación",
-      "Solo beneficios a corto plazo",
-      "Bloqueo tecnológico"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La gestión digital de activos puede apoyar eficiencia, transparencia y sostenibilidad."
-  },
-  {
-    "id": "BIM-070",
-    "category": "Gestión de la información",
-    "question": "¿Por qué deben definirse claramente las funciones de gestión de información?",
-    "options": [
-      "Cada agente tiene responsabilidades diferentes",
-      "Todos hacen las mismas tareas",
-      "El software asigna todo automáticamente",
-      "No existen roles"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La claridad evita lagunas, duplicidades y ambigüedades."
-  },
-  {
-    "id": "BIM-071",
-    "category": "Gestión de la información",
-    "question": "¿Quién debe aplicar los principios ISO 19650 para evitar procesos deficientes?",
-    "options": [
-      "Todos los agentes relevantes",
-      "Solo el cliente",
-      "Solo el modelador",
-      "Solo el proveedor del CDE"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La gestión coherente requiere que el proceso sea compartido entre los participantes."
-  },
-  {
-    "id": "BIM-072",
-    "category": "Gestión de la información",
-    "question": "¿Qué debería incluir un BEP respecto a la calidad?",
-    "options": [
-      "Procesos de control de calidad",
-      "Solo renders",
-      "Únicamente costes",
-      "La eliminación de revisiones"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El BEP debe explicar cómo se comprobará y aprobará la información."
-  },
-  {
-    "id": "BIM-073",
-    "category": "Gestión de la información",
-    "question": "¿De acuerdo con qué se crea el BEP?",
-    "options": [
-      "Los requisitos BIM e informativos del proyecto",
-      "La marca del software",
-      "La fecha de demolición",
-      "Solo la experiencia del coordinador"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El BEP responde a los requisitos definidos para la contratación y entrega."
-  },
-  {
-    "id": "BIM-074",
-    "category": "Gestión de la información",
-    "question": "¿Quién produce normalmente el BEP?",
-    "options": [
-      "El equipo de proyecto o adjudicatarios",
-      "El fabricante del software",
-      "Solo el propietario",
-      "La autoridad tributaria"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los adjudicatarios proponen cómo cumplirán los requisitos del adjudicador."
-  },
-  {
-    "id": "BIM-075",
-    "category": "Gestión de la información",
-    "question": "¿El BEP debe permanecer estático?",
-    "options": [
-      "No, se actualiza durante las fases del proyecto",
-      "Sí, nunca cambia",
-      "Solo cambia tras la obra",
-      "Desaparece al adjudicar"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El BEP evoluciona con el proyecto y sus acuerdos."
-  },
-  {
-    "id": "BIM-076",
-    "category": "Implantación BIM",
-    "question": "¿Cómo se reduce el riesgo de modelos desactualizados?",
-    "options": [
-      "Con control de versiones",
-      "Con newsletters",
-      "Con más renders",
-      "Eliminando archivos históricos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El versionado permite identificar la información vigente y trazable."
-  },
-  {
-    "id": "BIM-077",
-    "category": "Gestión de la información",
-    "question": "¿Qué especifican los EIR?",
-    "options": [
-      "Aspectos de gestión, comerciales y técnicos de la información",
-      "Solo geometría",
-      "Solo costes",
-      "Únicamente software"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los EIR concretan qué información debe intercambiarse y bajo qué condiciones."
-  },
-  {
-    "id": "BIM-078",
-    "category": "Implantación BIM",
-    "question": "¿Quién planifica la producción de información?",
-    "options": [
-      "El adjudicatario principal y cada adjudicatario",
-      "Solo el project manager",
-      "Personal ajeno",
-      "El proveedor del software"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La planificación se coordina en el equipo de desarrollo y sus equipos de trabajo."
-  },
-  {
-    "id": "BIM-079",
-    "category": "Implantación BIM",
-    "question": "¿Cómo puede abordarse la falta de competencias BIM?",
-    "options": [
-      "Especificando necesidades de formación",
-      "Comprando solo más software",
-      "Eliminando requisitos",
-      "Reduciendo coordinación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La capacitación debe responder a las brechas de aptitud identificadas."
-  },
-  {
-    "id": "BIM-080",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué elemento es central en un IDM?",
-    "options": [
-      "La definición de casos de uso",
-      "Un panel financiero",
-      "El AIM completo",
-      "Una licencia IFC"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El caso de uso origina el análisis de procesos y requisitos de intercambio."
-  },
-  {
-    "id": "BIM-081",
-    "category": "Implantación BIM",
-    "question": "¿Qué perspectiva protege los intereses de la comunidad durante el ciclo de vida?",
-    "options": [
-      "La perspectiva social de la gestión de información",
-      "La perspectiva gráfica",
-      "La perspectiva comercial únicamente",
-      "La perspectiva del software"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La gestión de información también debe considerar resultados sociales."
-  },
-  {
-    "id": "BIM-082",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Cuál es el formato IFC más utilizado?",
-    "options": [
-      "STEP Physical File SPF",
-      "ifcXML",
-      "ifcZIP",
-      "ifcOWL"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El formato STEP Physical File, normalmente .ifc, es el más difundido."
-  },
-  {
-    "id": "BIM-083",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Puede IFC generarse como XML?",
-    "options": [
-      "Sí, mediante ifcXML",
-      "No, nunca",
-      "Solo como DWG",
-      "Solo como PDF"
-    ],
-    "correctAnswer": 0,
-    "explanation": "IFC dispone de serializaciones, incluida XML."
-  },
-  {
-    "id": "BIM-084",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué versión IFC sigue siendo habitual en uso?",
-    "options": [
-      "IFC2x3",
-      "IFC6",
-      "IFC5",
-      "IFC1 únicamente"
-    ],
-    "correctAnswer": 0,
-    "explanation": "IFC2x3 continúa presente en numerosos flujos, junto a IFC4."
-  },
-  {
-    "id": "BIM-085",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué principio reconoce openBIM?",
-    "options": [
-      "Los formatos abiertos refuerzan la colaboración",
-      "Todos deben usar el mismo software",
-      "BCF sustituye a IFC",
-      "Los datos no deben reutilizarse"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los estándares abiertos mejoran transparencia, acceso e interoperabilidad."
-  },
-  {
-    "id": "BIM-086",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Cuál es un uso de IFC a largo plazo?",
-    "options": [
-      "Archivar información del proyecto",
-      "Enviar correos",
-      "Crear contratos laborales",
-      "Gestionar usuarios"
-    ],
-    "correctAnswer": 0,
-    "explanation": "IFC puede contribuir a conservar información independientemente del software nativo."
-  },
-  {
-    "id": "BIM-087",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué comunica BCF entre aplicaciones?",
-    "options": [
-      "Incidencias basadas en modelos",
-      "Modelos geométricos completos obligatoriamente",
-      "Nóminas",
-      "Licencias"
-    ],
-    "correctAnswer": 0,
-    "explanation": "BCF transmite incidencias, comentarios, estados y puntos de vista vinculados al modelo."
-  },
-  {
-    "id": "BIM-088",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué beneficio concreto ofrece BCF?",
-    "options": [
-      "Comunicar incidencias y cambios",
-      "Eliminar reuniones automáticamente",
-      "Sustituir el modelo IFC",
-      "Crear presupuestos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "BCF estructura la coordinación sin tener que reenviar todo el modelo."
-  },
-  {
-    "id": "BIM-089",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué organización desarrolla bSDD?",
-    "options": [
-      "buildingSMART",
-      "ISO exclusivamente",
-      "Un fabricante único",
-      "La autoridad fiscal"
-    ],
-    "correctAnswer": 0,
-    "explanation": "bSDD es un servicio de buildingSMART para vocabularios y propiedades."
-  },
-  {
-    "id": "BIM-090",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué permiten las openAPIs de buildingSMART?",
-    "options": [
-      "Compartir documentos desde distintos programas",
-      "Restringir datos a una plataforma",
-      "Usar protocolos obsoletos",
-      "Eliminar autenticación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Las APIs abiertas conectan aplicaciones y servicios CDE."
-  },
-  {
-    "id": "BIM-091",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué permite UCM de buildingSMART?",
-    "options": [
-      "Intercambiar mejores prácticas de manera accesible",
-      "Aislar conocimiento",
-      "Eliminar casos de uso",
-      "Limitar metodologías"
-    ],
-    "correctAnswer": 0,
-    "explanation": "UCM captura y comparte casos de uso y experiencias."
-  },
-  {
-    "id": "BIM-092",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Cuál es un resultado de los casos de uso UCM?",
-    "options": [
-      "Establecer un lenguaje común para BIM",
-      "Obligar a una marca",
-      "Eliminar objetivos",
-      "Reducir la comunicación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Una estructura uniforme mejora la comprensión entre la cadena de valor."
-  },
-  {
-    "id": "BIM-093",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Con qué estándares trabaja IDS?",
-    "options": [
-      "IFC y bSDD",
-      "Solo PDF",
-      "Solo DWG",
-      "Únicamente BCF"
-    ],
-    "correctAnswer": 0,
-    "explanation": "IDS complementa IFC y puede referenciar conceptos de bSDD."
-  },
-  {
-    "id": "BIM-094",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué puede definir IDS?",
-    "options": [
-      "Objetos, clasificaciones, materiales, propiedades, valores y unidades",
-      "Solo geometría",
-      "Solo usuarios",
-      "Solo costes"
-    ],
-    "correctAnswer": 0,
-    "explanation": "IDS expresa requisitos verificables de información."
-  },
-  {
-    "id": "BIM-095",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué tipo de validación facilita IDS?",
-    "options": [
-      "Validación automatizada de requisitos IFC",
-      "Validación de contratos laborales",
-      "Control financiero",
-      "Renderizado"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Al ser interpretable por ordenador, IDS permite comprobar modelos automáticamente."
-  },
-  {
-    "id": "BIM-096",
-    "category": "Implantación BIM",
-    "question": "¿Qué debe identificar una estrategia BIM corporativa?",
-    "options": [
-      "Los beneficios esperados de BIM",
-      "Solo marcas de software",
-      "Únicamente formatos gráficos",
-      "La eliminación de formación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La estrategia conecta inversión, objetivos y beneficios medibles."
-  },
-  {
-    "id": "BIM-097",
-    "category": "Implantación BIM",
-    "question": "¿Qué puede generar una implantación BIM?",
-    "options": [
-      "Redefinir requisitos tecnológicos",
-      "Eliminar actualizaciones",
-      "Evitar seguridad laboral",
-      "Reducir siempre el presupuesto"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los nuevos procesos pueden exigir cambios en software, hardware, redes e integración."
-  },
-  {
-    "id": "BIM-098",
-    "category": "Implantación BIM",
-    "question": "¿Qué procesos puede mejorar BIM en una organización?",
-    "options": [
-      "La eficiencia y racionalización interna",
-      "Solo marketing",
-      "Únicamente contratación",
-      "Solo dibujo"
-    ],
-    "correctAnswer": 0,
-    "explanation": "BIM debe relacionarse con procesos y objetivos empresariales."
-  },
-  {
-    "id": "BIM-099",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué ofrece BIM para la toma de decisiones?",
-    "options": [
-      "Pruebas de escenarios",
-      "Decisiones sin datos",
-      "Eliminación de alternativas",
-      "Solo imágenes"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los modelos permiten comparar escenarios y anticipar resultados."
-  },
-  {
-    "id": "BIM-100",
-    "category": "Implantación BIM",
-    "question": "¿Qué desafío humano aparece en la adopción BIM?",
-    "options": [
-      "Resistencia de los empleados",
-      "Exceso de colaboración",
-      "Ausencia de cambios",
-      "Demasiada interoperabilidad"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La gestión del cambio debe abordar hábitos, funciones y resistencia."
-  },
-  {
-    "id": "BIM-101",
-    "category": "Implantación BIM",
-    "question": "¿Qué otro desafío de adopción BIM es frecuente?",
-    "options": [
-      "Encontrar recursos competentes",
-      "Tener demasiados estándares",
-      "No necesitar formación",
-      "Ausencia total de tecnología"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La disponibilidad de personas con competencias adecuadas es crítica."
-  },
-  {
-    "id": "BIM-102",
-    "category": "Implantación BIM",
-    "question": "¿Qué reto se relaciona con la información compartida?",
-    "options": [
-      "Seguridad e intercambio de datos",
-      "El color de los modelos",
-      "El tamaño de la oficina",
-      "La publicidad"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Compartir información requiere controles, acuerdos y seguridad."
-  },
-  {
-    "id": "BIM-103",
-    "category": "Implantación BIM",
-    "question": "Según el material, ¿qué fases resumen la adopción?",
-    "options": [
-      "Motivación, colaboración y capacitación",
-      "Diseño, obra y ventas",
-      "Análisis, entrega y cierre",
-      "Compra, instalación y render"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La adopción necesita motivación, colaboración y desarrollo de capacidades."
-  },
-  {
-    "id": "BIM-104",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué debe comprender la dirección para digitalizar a escala?",
-    "options": [
-      "El potencial tecnológico y los cambios organizativos necesarios",
-      "Solo el coste de licencias",
-      "Solo modelado 3D",
-      "Únicamente marketing"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El liderazgo debe alinear estructura, inversión, capacidades y cultura."
-  },
-  {
-    "id": "BIM-105",
-    "category": "Implantación BIM",
-    "question": "¿Qué áreas incluye una implantación BIM organizativa?",
-    "options": [
-      "Estrategia, usos, procesos, información, infraestructura y personal",
-      "Solo software y hardware",
-      "Solo diseño y obra",
-      "Solo contratos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Una implantación completa combina objetivos, procesos, personas, datos y tecnología."
-  },
-  {
-    "id": "BIM-106",
-    "category": "Implantación BIM",
-    "question": "¿Cuáles son los tres pasos de mejora de madurez BIM?",
-    "options": [
-      "Evaluar, alinear y mejorar",
-      "Comprar, instalar y usar",
-      "Diseñar, construir y vender",
-      "Definir, exportar y archivar"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La organización evalúa su situación, alinea objetivos y desarrolla una estrategia de progreso."
-  },
-  {
-    "id": "BIM-107",
-    "category": "Implantación BIM",
-    "question": "¿Qué necesita una adopción BIM creciente?",
-    "options": [
-      "Más colaboración y partes interesadas motivadas y capacitadas",
-      "Menos comunicación",
-      "Solo software propietario",
-      "Eliminar formación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El cambio depende de colaboración, motivación y capacidades."
-  },
-  {
-    "id": "BIM-108",
-    "category": "Gestión de la información",
-    "question": "¿Qué constituye la base de la garantía de calidad BIM?",
-    "options": [
-      "Requisitos de información estructurados",
-      "Modelos con más polígonos",
-      "Más reuniones",
-      "Una única aplicación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los requisitos permiten comprobar si la información entregada es adecuada."
-  },
-  {
-    "id": "BIM-109",
-    "category": "Fundamentos BIM",
-    "question": "¿Con qué sistema puede alinearse la gestión de activos?",
-    "options": [
-      "ISO 55000",
-      "ISO 19650-6 únicamente",
-      "BCF",
-      "MVD"
-    ],
-    "correctAnswer": 0,
-    "explanation": "ISO 55000 aporta un marco de gestión de activos complementario."
-  },
-  {
-    "id": "BIM-110",
-    "category": "Gestión de la información",
-    "question": "¿Qué debe hacer una política de calidad?",
-    "options": [
-      "Comunicar objetivos, responsabilidades y mejora continua",
-      "Eliminar controles",
-      "Limitar revisiones",
-      "Depender solo del software"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La calidad necesita liderazgo, criterios, control y mejora continua."
-  },
-  {
-    "id": "BIM-111",
-    "category": "Implantación BIM",
-    "question": "¿Qué información especifican los requisitos de seguridad?",
-    "options": [
-      "Información sensible y cómo crearla, usarla, almacenarla y eliminarla",
-      "Solo geometría",
-      "Solo presupuestos",
-      "Únicamente contraseñas"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La seguridad cubre el ciclo de vida de la información sensible."
-  },
-  {
-    "id": "BIM-112",
-    "category": "Implantación BIM",
-    "question": "¿Qué documento acompaña a los requisitos de seguridad?",
-    "options": [
-      "Plan de gestión de seguridad e incidentes",
-      "Solo el BEP gráfico",
-      "Un MVD",
-      "Una licencia de software"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La gestión debe prever medidas y respuesta ante vulneraciones."
-  },
-  {
-    "id": "BIM-113",
-    "category": "Gestión de la información",
-    "question": "¿Cuál es la función del adjudicatario principal?",
-    "options": [
-      "Coordinar la información entre adjudicatarios y adjudicador",
-      "Sustituir a todos los autores",
-      "Elegir siempre el software",
-      "Gestionar únicamente costes"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El adjudicatario principal coordina la entrega de información del equipo."
-  },
-  {
-    "id": "BIM-114",
-    "category": "Gestión de la información",
-    "question": "¿Qué es un contenedor de información?",
-    "options": [
-      "Información persistente y recuperable en un archivo, sistema o aplicación",
-      "Solo una carpeta física",
-      "Únicamente un modelo 3D",
-      "Un contrato"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Puede ser un archivo, documento, modelo o conjunto de datos identificable de forma unívoca."
-  },
-  {
-    "id": "BIM-115",
-    "category": "Gestión de la información",
-    "question": "¿Cómo debe identificarse un contenedor de información?",
-    "options": [
-      "De forma unívoca",
-      "Solo por el autor",
-      "Mediante un color",
-      "Sin nomenclatura"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La identificación única facilita control, búsqueda, estado y trazabilidad."
-  },
-  {
-    "id": "BIM-116",
-    "category": "Gestión de la información",
-    "question": "¿Qué acompaña a un CDE además de la plataforma?",
-    "options": [
-      "Un flujo de trabajo y procedimiento de gestión",
-      "Solo almacenamiento",
-      "Un renderizador",
-      "Una lista de licencias"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El CDE es un proceso, no solamente una herramienta tecnológica."
-  },
-  {
-    "id": "BIM-117",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué debe indicar una matriz de responsabilidad de entrega?",
-    "options": [
-      "Qué, quién, cuándo, cómo y para quién se entrega",
-      "Solo el formato",
-      "Solo el coste",
-      "Únicamente el software"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La matriz asigna responsabilidades y condiciones de entrega."
-  },
-  {
-    "id": "BIM-118",
-    "category": "Fundamentos BIM",
-    "question": "¿Cuándo debería evaluarse la capacidad del equipo propuesto?",
-    "options": [
-      "Antes de la adjudicación",
-      "Solo al cerrar el proyecto",
-      "Después de la demolición",
-      "Nunca"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La evaluación previa reduce el riesgo de contratar equipos sin capacidad suficiente."
-  },
-  {
-    "id": "BIM-119",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué evalúa cada equipo de trabajo antes de adjudicar?",
-    "options": [
-      "Capacidad para gestionar y producir información y TI disponible",
-      "Solo ingresos",
-      "Solo diseño gráfico",
-      "Únicamente tamaño de plantilla"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La aptitud combina personas, procesos y tecnología."
-  },
-  {
-    "id": "BIM-120",
-    "category": "Gestión de la información",
-    "question": "¿Qué debe contener el BEP sobre gestión de información?",
-    "options": [
-      "Personas responsables, estrategia y matriz de responsabilidades",
-      "Solo una portada",
-      "Únicamente calendario",
-      "Solo lista de modelos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El BEP establece la organización y métodos de producción de información."
-  },
-  {
-    "id": "BIM-121",
-    "category": "Gestión de la información",
-    "question": "¿Qué objetivo tiene el BEP en fases tempranas?",
-    "options": [
-      "Estimular planificación y comunicación directa",
-      "Eliminar reuniones",
-      "Sustituir contratos",
-      "Seleccionar un único software"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La planificación temprana alinea expectativas, responsabilidades y métodos."
-  },
-  {
-    "id": "BIM-122",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué es buildingSMART International?",
-    "options": [
-      "Una organización internacional sin ánimo de lucro",
-      "Un fabricante de software",
-      "Una constructora",
-      "Una autoridad fiscal"
-    ],
-    "correctAnswer": 0,
-    "explanation": "buildingSMART impulsa estándares y servicios abiertos para activos construidos."
-  },
-  {
-    "id": "BIM-123",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué promueve buildingSMART?",
-    "options": [
-      "Estándares abiertos para intercambio de información",
-      "Dependencia de un proveedor",
-      "Formatos cerrados",
-      "Solo modelado geométrico"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Su misión incluye desarrollar y fomentar estándares openBIM."
-  },
-  {
-    "id": "BIM-124",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Cómo se define openBIM?",
-    "options": [
-      "Enfoque colaborativo basado en estándares y flujos abiertos",
-      "Software gratuito",
-      "Un formato único",
-      "Un modelo federado"
-    ],
-    "correctAnswer": 0,
-    "explanation": "openBIM es un enfoque de trabajo neutral respecto al proveedor."
-  },
-  {
-    "id": "BIM-125",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué mejora openBIM en las licitaciones?",
-    "options": [
-      "Procesos más abiertos e inclusivos",
-      "Bloqueo de proveedores",
-      "Eliminación de requisitos",
-      "Uso obligatorio de una aplicación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los estándares abiertos facilitan participación y competencia."
-  },
-  {
-    "id": "BIM-126",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué favorece openBIM respecto a los datos?",
-    "options": [
-      "Su reutilización",
-      "Su eliminación",
-      "Su aislamiento",
-      "Su dependencia de un autor"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los datos abiertos y estructurados pueden reutilizarse en distintos procesos."
-  },
-  {
-    "id": "BIM-127",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué describe una MVD respecto a IFC?",
-    "options": [
-      "Los datos necesarios para uno o más requisitos de intercambio",
-      "Todo el esquema sin filtrar",
-      "Un software",
-      "Un contrato de licencia"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La MVD delimita qué parte del esquema se requiere para un caso de uso."
-  },
-  {
-    "id": "BIM-128",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué ontología utiliza bSDD?",
-    "options": [
-      "ISO 12006-3",
-      "ISO 55000",
-      "ISO 19650-2",
-      "ISO 9001"
-    ],
-    "correctAnswer": 0,
-    "explanation": "bSDD usa ISO 12006-3 para estructurar conceptos del sector."
-  },
-  {
-    "id": "BIM-129",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué objetivo tiene el UCM durante el ciclo de vida?",
-    "options": [
-      "Definir requisitos para casos de uso BIM",
-      "Obligar a una fase única",
-      "Eliminar objetivos",
-      "Sustituir IFC"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los casos de uso pueden aplicarse en planificación, diseño, construcción, operación y demolición."
-  },
-  {
-    "id": "BIM-130",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué define un caso de uso BIM?",
-    "options": [
-      "Un objetivo claro y un resultado o beneficio específico",
-      "Una marca de software",
-      "Solo un modelo 3D",
-      "Un contrato automático"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El caso de uso vincula necesidades, procesos, participantes e información."
-  },
-  {
-    "id": "BIM-131",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué describe un IDM?",
-    "options": [
-      "Necesidades empresariales, procesos y requisitos de información",
-      "Solo propiedades IFC",
-      "Solo incidencias BCF",
-      "Únicamente un CDE"
-    ],
-    "correctAnswer": 0,
-    "explanation": "IDM documenta el proceso óptimo y la información necesaria en cada intercambio."
-  },
-  {
-    "id": "BIM-132",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué API openCDE cubre control de versiones y autenticación?",
-    "options": [
-      "Foundations API",
-      "Documents API",
-      "BCF API únicamente",
-      "IDS API"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Foundations API aporta funciones comunes para implementaciones CDE."
-  },
-  {
-    "id": "BIM-133",
-    "category": "openBIM y buildingSMART",
-    "question": "¿Qué API openCDE agiliza carga y descarga de archivos?",
-    "options": [
-      "Documents API",
-      "Foundations API",
-      "MVD API",
-      "AIM API"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Documents API gestiona documentos y sus metadatos."
-  },
-  {
-    "id": "BIM-134",
-    "category": "Implantación BIM",
-    "question": "¿Qué debe relacionar un KPI BIM?",
-    "options": [
-      "Objetivos con resultados medibles",
-      "Solo número de archivos",
-      "Solo horas de modelado",
-      "Únicamente licencias"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los KPI permiten verificar si la implantación alcanza beneficios definidos."
-  },
-  {
-    "id": "BIM-135",
-    "category": "Implantación BIM",
-    "question": "¿Qué puede ser un KPI BIM práctico?",
-    "options": [
-      "Reducir incidencias por proyecto",
-      "Aumentar correos",
-      "Comprar más software",
-      "Crear más carpetas"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La reducción de incidencias puede medirse y vincularse a mejora de procesos."
-  },
-  {
-    "id": "BIM-136",
-    "category": "Implantación BIM",
-    "question": "¿Qué otro KPI BIM puede utilizarse?",
-    "options": [
-      "Verificar cumplimiento de programas",
-      "Número de colores",
-      "Cantidad de reuniones sin objetivo",
-      "Tamaño de archivos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El cumplimiento de planificación permite evaluar resultados operativos."
-  },
-  {
-    "id": "BIM-137",
-    "category": "Implantación BIM",
-    "question": "¿Qué integración puede apoyar una estrategia BIM?",
-    "options": [
-      "BIM y ERP",
-      "BCF y correo únicamente",
-      "PDF y papel",
-      "Render y marketing"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Integrar sistemas de proyecto y gestión conecta información técnica y empresarial."
-  },
-  {
-    "id": "BIM-138",
-    "category": "Implantación BIM",
-    "question": "¿Qué debe establecer la infraestructura BIM?",
-    "options": [
-      "Software, hardware, redes y espacios de trabajo necesarios",
-      "Solo un visor",
-      "Solo almacenamiento local",
-      "Únicamente impresoras"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La infraestructura debe responder a los usos y procesos BIM definidos."
-  },
-  {
-    "id": "BIM-139",
-    "category": "Implantación BIM",
-    "question": "¿Qué debe definir el ámbito de personal en una implantación BIM?",
-    "options": [
-      "Funciones, responsabilidades y formación",
-      "Solo salarios",
-      "Solo horarios",
-      "Únicamente organigramas"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Las personas necesitan roles claros y capacitación adecuada."
-  },
-  {
-    "id": "BIM-140",
-    "category": "Implantación BIM",
-    "question": "¿Por qué se prueban periódicamente las medidas de seguridad?",
-    "options": [
-      "Para asegurar su eficacia y actualización",
-      "Solo por estética",
-      "Para eliminar controles",
-      "Únicamente tras cerrar el proyecto"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Las amenazas y configuraciones cambian, por lo que las medidas deben verificarse."
-  },
-  {
-    "id": "BIM-141",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué porcentaje mínimo exige el examen real según la guía aportada?",
-    "options": [
-      "75%",
-      "50%",
-      "60%",
-      "90%"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La guía indica un mínimo del 75%, equivalente a 19 aciertos sobre 25 al redondear preguntas completas."
-  },
-  {
-    "id": "BIM-142",
-    "category": "Fundamentos BIM",
-    "question": "¿Cuántas preguntas contiene el examen?",
-    "options": [
-      "25",
-      "20",
-      "30",
-      "50"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El examen contiene 25 preguntas, cinco por cada uno de los cinco módulos."
-  },
-  {
-    "id": "BIM-143",
-    "category": "Fundamentos BIM",
-    "question": "¿Cuánto tiempo hay para completar el examen?",
-    "options": [
-      "30 minutos",
-      "25 minutos",
-      "45 minutos",
-      "60 minutos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La guía establece una duración máxima de 30 minutos."
-  },
-  {
-    "id": "BIM-144",
-    "category": "Fundamentos BIM",
-    "question": "¿Cuántas preguntas corresponden a cada módulo?",
-    "options": [
-      "5",
-      "3",
-      "10",
-      "25"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Las 25 preguntas se distribuyen en cinco módulos con cinco preguntas cada uno."
-  },
-  {
-    "id": "BIM-145",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué significa que BIM sea un proceso colaborativo?",
-    "options": [
-      "Que distintos participantes producen, comparten y utilizan información coordinada",
-      "Que todos trabajan en un único archivo simultáneamente",
-      "Que solo existe un responsable del modelo",
-      "Que no se requieren procedimientos de aprobación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La colaboración BIM organiza la producción, intercambio y uso coordinado de información entre participantes."
-  },
-  {
-    "id": "BIM-146",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué diferencia principal existe entre BIM y CAD tradicional?",
-    "options": [
-      "CAD no puede representar geometría",
-      "BIM gestiona objetos e información relacionada, no solo representación gráfica",
-      "BIM solo sirve para crear renders",
-      "CAD siempre contiene más propiedades"
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 40,
+    "question": "Los principales usos de IFC incluyen:",
+    "options": [
+      "edición de modelos de diseño.",
+      "Intercambio de información de una parte (software) a otra.",
+      "producir dibujos con anotaciones desde un modelo de datos.",
+      "identificar y gestionar incidencias de diseño basadas en los modelos."
     ],
     "correctAnswer": 1,
-    "explanation": "BIM vincula objetos, propiedades y relaciones, mientras que CAD se centra principalmente en la representación gráfica."
+    "explanation": "Según el material de examen, la respuesta correcta es: Intercambio de información de una parte (software) a otra..",
+    "verified": true
   },
   {
-    "id": "BIM-147",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué dimensión BIM relaciona los elementos del modelo con el tiempo?",
+    "id": "BSI-B4-012",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 40,
+    "question": "El bSDD contiene una biblioteca de:",
     "options": [
-      "5D",
-      "3D",
-      "4D",
-      "6D"
+      "proyectos openBIM",
+      "productos de fabricantes",
+      "módulos de texto para redactar documentos de licitación",
+      "objetos y sus atributos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: objetos y sus atributos.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-013",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 41,
+    "question": "Una ventaja de utilizar BCF es:",
+    "options": [
+      "facilitar la entrega de los modelos de información",
+      "notificaciones basadas en email",
+      "la eliminación de reuniones de obra",
+      "comunicar incidencias y/o cambios"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: comunicar incidencias y/o cambios.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-014",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 41,
+    "question": "Los principios de openBIM® reconocen que:",
+    "options": [
+      "es necesario reducir los honorarios de diseño.",
+      "Las tecnologías de fabricación digital transformarán la industria.",
+      "las actividades de mantenimiento del edificio pueden ser automatizadas.",
+      "Los flujos de trabajo de colaboración se ven reforzados por formatos de datos abiertos y ágiles."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: Los flujos de trabajo de colaboración se ven reforzados por formatos de datos abiertos y ágiles..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-015",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 41,
+    "question": "Los beneficios del servicio de Gestión de Casos de Uso se incluye:",
+    "options": [
+      "establecer un lenguaje común para las aplicaciones de BIM en un proyecto.",
+      "aislar el conocimiento en equipos específicos.",
+      "reducir la necesidad de comunicación en los proyectos.",
+      "limitar el alcance de las herramientas digitales en la gestión de proyectos."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: establecer un lenguaje común para las aplicaciones de BIM en un proyecto..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-016",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 42,
+    "question": "El bSDD es:",
+    "options": [
+      "una metodología que define mapas de procesos y requisitos de intercambio",
+      "una aplicación informática para visualizar modelos",
+      "un producto de buildingSMART",
+      "un lenguaje de programación"
     ],
     "correctAnswer": 2,
-    "explanation": "4D añade la planificación temporal al modelo para analizar secuencias y actividades."
+    "explanation": "Según el material de examen, la respuesta correcta es: un producto de buildingSMART.",
+    "verified": true
   },
   {
-    "id": "BIM-148",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué dimensión BIM se asocia habitualmente con mediciones y costes?",
+    "id": "BSI-B4-017",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 42,
+    "question": "Uno de los beneficios del openBIM es:",
     "options": [
-      "5D",
-      "2D",
-      "4D",
-      "7D"
+      "que los archivos no tienen límite de tamaño",
+      "que todos los procesos pueden tener lugar en el entorno de modelado nativo",
+      "la posibilidad de utilizar varias aplicaciones informáticas en un proyecto",
+      "que las aplicaciones informáticas son gratis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: la posibilidad de utilizar varias aplicaciones informáticas en un proyecto.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-018",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 42,
+    "question": "El formato más utilizado de IFC es:",
+    "options": [
+      "ifcXML",
+      "ifcZIP",
+      "ifcOWL",
+      "STEP Physical File (SPF)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: STEP Physical File (SPF).",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-019",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 43,
+    "question": "openBIM implica:",
+    "options": [
+      "crear modelos en BCF",
+      "utilizar estándares de código abierto",
+      "crear modelos en IFC",
+      "Un proceso de colaboración neutral con respecto a proveedores tecnológicos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: Un proceso de colaboración neutral con respecto a proveedores tecnológicos.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-020",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 43,
+    "question": "Los procedimientos de revisión y feedback en la ISO 19650 tiene por objeto:",
+    "options": [
+      "mejorar los procesos a través de análisis y ajustes continuos.",
+      "mantener los procesos sin realizar cambios.",
+      "centrarse exclusivamente en las etapas tempranas, sin considerar las mejoras en todo el ciclo de vida.",
+      "limitar el feedback para evitar aspectos complejos"
     ],
     "correctAnswer": 0,
-    "explanation": "5D vincula el modelo con cantidades, presupuestos y control económico."
+    "explanation": "Según el material de examen, la respuesta correcta es: mejorar los procesos a través de análisis y ajustes continuos..",
+    "verified": true
   },
   {
-    "id": "BIM-149",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué es un objeto BIM?",
+    "id": "BSI-B4-021",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 43,
+    "question": "BCF permite a diferentes aplicaciones de software comunicar:",
     "options": [
-      "Una imagen renderizada",
-      "Una entidad digital con geometría, propiedades y relaciones",
-      "Un archivo PDF",
-      "Una capa CAD sin atributos"
+      "Incidencias en el modelo",
+      "Problemas de incompatibilidad de la API",
+      "Problemas de Interoperabilidad del software",
+      "Problemas de validación de COBie"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: Incidencias en el modelo.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-022",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 44,
+    "question": "Una MVD es:",
+    "options": [
+      "Un software de código abierto.",
+      "Parte de un plan de ejecución BIM.",
+      "Una vista filtrada del esquema ifc.",
+      "Una alternativa al esquema ifc."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Una vista filtrada del esquema ifc..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-023",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 44,
+    "question": "openBlM® es:",
+    "options": [
+      "Una forma de trabajar no-propietaria.",
+      "Un sinónimo de trabajo ágil.",
+      "Un sinónimo de BIM voluntario.",
+      "Un software."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: Una forma de trabajar no-propietaria..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-024",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 44,
+    "question": "Los principales usos de IFC incluyen:",
+    "options": [
+      "Definir los requisitos de información de la organización.",
+      "La asignación de terminologías a través de múltiples idiomas y sistemas de clasificación.",
+      "Archivar la información del proyecto para su conservación a largo plazo.",
+      "Describir los casos de uso, los mapas de procesos y los requisitos de intercambio."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Archivar la información del proyecto para su conservación a largo plazo..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-025",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 45,
+    "question": "Una MVD es:",
+    "options": [
+      "Un software de código abierto.",
+      "Parte de un plan de ejecución BIM.",
+      "Una vista filtrada del esquema ifc.",
+      "Una alternativa al esquema ifc."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: Una vista filtrada del esquema ifc..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B4-026",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 45,
+    "question": "Las openAPls de buildingSMART tienen como objetivo:",
+    "options": [
+      "restringir el intercambio de datos a plataformas propietarias específicas,",
+      "permitir que los agentes compartan documentos desde diferentes software",
+      "limitar eI desarrollo de API a unos pocos grandes proveedores de software.",
+      "promover el uso de protocolos de comunicación Obsoletos."
     ],
     "correctAnswer": 1,
-    "explanation": "Un objeto BIM puede combinar representación geométrica, datos alfanuméricos, comportamiento y relaciones."
+    "explanation": "Según el material de examen, la respuesta correcta es: permitir que los agentes compartan documentos desde diferentes software.",
+    "verified": true
   },
   {
-    "id": "BIM-150",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué describe un modelo disciplinar?",
+    "id": "BSI-B4-027",
+    "category": "openBIM y buildingSMART",
+    "block": 4,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 45,
+    "question": "EI servicio de Gestión de Casos de Uso (IJCM) de buildingSMART permite:",
     "options": [
-      "Un modelo creado para una disciplina o función determinada",
-      "Un modelo sin responsable",
-      "Un archivo que sustituye todos los documentos",
-      "Un modelo utilizado únicamente en obra"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Arquitectura, estructuras e instalaciones suelen producir modelos disciplinares que posteriormente se coordinan."
-  },
-  {
-    "id": "BIM-151",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué es un modelo federado?",
-    "options": [
-      "Un archivo nativo obligatorio",
-      "Una combinación coordinada de modelos de diferentes disciplinas",
-      "Un modelo sin geometría",
-      "Una copia de seguridad del CDE"
+      "poner el foco únicamente en el conocimiento teórico sin tener en cuenta la aplicación práctica.",
+      "eI intercambio, accesible, de las mejores prácticas de la industria de la construcción.",
+      "limitar eI intercambio de metodologías propietarias.",
+      "eI desarrollo de soluciones individualizadas y no compartibles."
     ],
     "correctAnswer": 1,
-    "explanation": "La federación reúne modelos disciplinares manteniendo su autoría y permitiendo coordinación conjunta."
+    "explanation": "Según el material de examen, la respuesta correcta es: eI intercambio, accesible, de las mejores prácticas de la industria de la construcción..",
+    "verified": true
   },
   {
-    "id": "BIM-152",
-    "category": "Fundamentos BIM",
-    "question": "¿Cuál es un ejemplo de información alfanumérica de un elemento BIM?",
+    "id": "BSI-B5-001",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 47,
+    "question": "No implantar BIM con la estrategia empresarial puede significar:",
     "options": [
-      "La posición de la cámara",
-      "La resistencia al fuego",
-      "La resolución del monitor",
-      "El color del fondo de pantalla"
+      "reducir el coste de la implantación",
+      "más oportunidades de proyecto",
+      "una inversión desperdiciada",
+      "mayor flexibilidad"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: una inversión desperdiciada.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-002",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 47,
+    "question": "BIM ayuda a las organizaciones a:",
+    "options": [
+      "eliminar la necesidad de colaboradores externos",
+      "fusionar departamentos internos",
+      "desarrollar una jerarquía plana de la organización",
+      "mejorar la eficiencia de los procesos internos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: mejorar la eficiencia de los procesos internos.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-003",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 47,
+    "question": "Un beneficio importante de la adopción de BIM en una organización es:",
+    "options": [
+      "reducir el número de trabajadores",
+      "la racionalización de los procesos internos",
+      "reducir la huella de carbono",
+      "centrarse en proyectos grandes y complejos"
     ],
     "correctAnswer": 1,
-    "explanation": "La resistencia al fuego es una propiedad alfanumérica asociable a un elemento."
+    "explanation": "Según el material de examen, la respuesta correcta es: la racionalización de los procesos internos.",
+    "verified": true
   },
   {
-    "id": "BIM-153",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué expresa el nivel de necesidad de información?",
+    "id": "BSI-B5-004",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 48,
+    "question": "Los desafíos de la adopción del BIM incluyen:",
     "options": [
-      "La cantidad y calidad de información adecuadas para un propósito",
-      "El número de licencias necesarias",
-      "La velocidad de exportación IFC",
-      "La cantidad máxima de geometría posible"
+      "elevados costes de software y formación",
+      "presión desde empresas multinacionales",
+      "Big Data y computación en la nube",
+      "dependencia de fabricantes de software"
     ],
     "correctAnswer": 0,
-    "explanation": "El nivel de necesidad de información evita producir información insuficiente o excesiva para el uso previsto."
+    "explanation": "Según el material de examen, la respuesta correcta es: elevados costes de software y formación.",
+    "verified": true
   },
   {
-    "id": "BIM-154",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué es la información geométrica en un modelo BIM?",
+    "id": "BSI-B5-005",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 48,
+    "question": "Las empresas deberían identificar los beneficios del BIM en:",
     "options": [
-      "La representación de forma, tamaño y ubicación de elementos",
-      "La lista de usuarios del proyecto",
-      "El presupuesto contractual",
-      "El historial de correos"
+      "una estrategia BIM corporativa",
+      "un Plan de Ejecución BIM",
+      "Los requisitos de información de la empresa",
+      "Las directrices BIM de la empresa"
     ],
     "correctAnswer": 0,
-    "explanation": "La información geométrica describe aspectos espaciales y físicos de los objetos."
+    "explanation": "Según el material de examen, la respuesta correcta es: una estrategia BIM corporativa.",
+    "verified": true
   },
   {
-    "id": "BIM-155",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué es la información no geométrica?",
+    "id": "BSI-B5-006",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 48,
+    "question": "La implantación BIM puede conducir a:",
     "options": [
-      "Solo imágenes 2D",
-      "Propiedades, clasificaciones, relaciones y documentos vinculados",
-      "Únicamente coordenadas",
-      "Solo materiales visuales"
+      "Eliminar las actualizaciones de software",
+      "Redefinir los requisitos tecnológicos",
+      "Reducir el presupuesto anual",
+      "Eludir el cumplimiento de los requisitos de salud y seguridad en el trabajo"
     ],
     "correctAnswer": 1,
-    "explanation": "La información no geométrica incluye datos alfanuméricos y documentación necesaria para distintos usos."
+    "explanation": "Según el material de examen, la respuesta correcta es: Redefinir los requisitos tecnológicos.",
+    "verified": true
   },
   {
-    "id": "BIM-156",
-    "category": "Fundamentos BIM",
-    "question": "¿Cuál es el objetivo de coordinar modelos?",
+    "id": "BSI-B5-007",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 49,
+    "question": "Las empresas se benefician de la implantación BIM en:",
     "options": [
-      "Aumentar el tamaño de los archivos",
-      "Identificar incompatibilidades y mejorar la integración entre disciplinas",
-      "Eliminar la responsabilidad de los autores",
-      "Convertir todos los modelos al mismo software"
+      "reducir la huella de carbono",
+      "centrarse en proyectos grandes y complejos",
+      "reducir el número de trabajadores",
+      "mejorar la eficiencia y reducir costes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: mejorar la eficiencia y reducir costes.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-008",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 49,
+    "question": "las empresas pueden medir su nivel de madurez BIM evaluando:",
+    "options": [
+      "los procesos internos y flujos de información",
+      "sus competidores",
+      "los estándares BIM actuales",
+      "sus ingresos financieros"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: los procesos internos y flujos de información.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-009",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 49,
+    "question": "El BIM es de valor para los propietarios y operadores de edificios porque:",
+    "options": [
+      "automatiza los procesos de diseño",
+      "elimina las actividades de mantenimiento",
+      "automatiza los procesos de construcción",
+      "proporciona un repositorio central y digital de información sobre el activo construido"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: proporciona un repositorio central y digital de información sobre el activo construido.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-010",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 50,
+    "question": "Las normas sobre seguridad de datos pueden incluir:",
+    "options": [
+      "la gestión de los derechos de acceso a un servidor o plataforma en la nube",
+      "no utilizar el Entorno Común de Datos (CDE) para ninguna entrega de información contractual",
+      "enviar datos del modelo únicamente como adjuntos al email",
+      "solicitar a los empleados que se realicen copias de seguridad diarias en su disco duro personal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: la gestión de los derechos de acceso a un servidor o plataforma en la nube.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-011",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 50,
+    "question": "Los desafíos de la adopción del BIM incluyen:",
+    "options": [
+      "encontrar recursos competentes",
+      "menor compromiso del cliente",
+      "reducir los costes del diseño",
+      "Big Data"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: encontrar recursos competentes.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-012",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 50,
+    "question": "Los beneficios de un plan estratégico BIM incluyen:",
+    "options": [
+      "proporcionar un punto de referencia a partir del cual se puedan medir los progresos.",
+      "sostenibilidad.",
+      "más mandatos de los clientes.",
+      "mejor exportación IFC."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Según el material de examen, la respuesta correcta es: proporcionar un punto de referencia a partir del cual se puedan medir los progresos..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-013",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 51,
+    "question": "Las organizaciones pueden medir su nivel de madurez BIM:",
+    "options": [
+      "utilizando únicamente aplicaciones en la nube",
+      "asistiendo a conferencias BIM",
+      "ofreciendo a sus empleados flexibilidad de horarios",
+      "evaluando las capacidades de sus trabajadores y recursos"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: evaluando las capacidades de sus trabajadores y recursos.",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-014",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 51,
+    "question": "La implantación de BIM puede beneficiar a una organización debido a:",
+    "options": [
+      "reducir las emisiones de C02.",
+      "reducir los salarios de los empleados.",
+      "el soporte a las pruebas de escenarios y la toma de decisiones.",
+      "aumentar la urbanización"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: el soporte a las pruebas de escenarios y la toma de decisiones..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-015",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 51,
+    "question": "Los retos para una adopción de BIM pueden incluir:",
+    "options": [
+      "realidad aumentada.",
+      "inteligencia artificial.",
+      "openBIM®.",
+      "resistencia de los empleados."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Según el material de examen, la respuesta correcta es: resistencia de los empleados..",
+    "verified": true
+  },
+  {
+    "id": "BSI-B5-016",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 52,
+    "question": "Los retos para la adopción del BIM son, entre otros, los siguientes:",
+    "options": [
+      "Trabajo remoto.",
+      "La seguridad y el intercambio de datos.",
+      "La falta de software BIM.",
+      "La falta de tecnologías de fabricación digital."
     ],
     "correctAnswer": 1,
-    "explanation": "La coordinación ayuda a localizar interferencias, inconsistencias y necesidades de ajuste."
+    "explanation": "Según el material de examen, la respuesta correcta es: La seguridad y el intercambio de datos..",
+    "verified": true
   },
   {
-    "id": "BIM-157",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué es una interferencia o clash en coordinación BIM?",
+    "id": "BSI-B5-017",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": "base",
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 52,
+    "question": "Según el World Economic Forum, el proceso de adopción de BIM comprende 3 fases:",
     "options": [
-      "Una incompatibilidad espacial o funcional entre elementos",
-      "Una copia de un modelo",
-      "Un error de contraseña",
-      "Una propiedad IFC"
+      "definición, implementación y revisión.",
+      "motivación, implementación y revisión.",
+      "motivación, colaboración y capacitación.",
+      "análisis, entrega y finalización"
     ],
-    "correctAnswer": 0,
-    "explanation": "Una interferencia aparece cuando elementos o requisitos entran en conflicto espacial o funcional."
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: motivación, colaboración y capacitación..",
+    "verified": true
   },
   {
-    "id": "BIM-158",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué significa que la información BIM sea reutilizable?",
+    "id": "BSI-B5-018",
+    "category": "Implantación BIM",
+    "block": 5,
+    "edition": 2025,
+    "source": "bSI Examen v07-25.09",
+    "sourcePage": 52,
+    "question": "EI testeo de medidas de seguridad es:",
     "options": [
-      "Que nunca debe actualizarse",
-      "Que puede apoyar otros procesos sin volver a crearla desde cero",
-      "Que solo puede abrirla el autor",
-      "Que debe duplicarse para cada fase"
+      "una parte opcional de la gestión de la seguridad.",
+      "pocas veces necesario si la configuración de seguridad es robusta.",
+      "esencial para garantizar que son efectivas y que están actualizadas.",
+      "considerado solo si aparecen brechas de seguridad."
     ],
-    "correctAnswer": 1,
-    "explanation": "La información estructurada puede reutilizarse en coordinación, mediciones, planificación, operación y otros usos."
-  },
-  {
-    "id": "BIM-159",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué relación existe entre BIM y el ciclo de vida del activo?",
-    "options": [
-      "BIM se limita al diseño",
-      "BIM puede apoyar planificación, diseño, construcción, operación y fin de vida",
-      "BIM solo comienza al finalizar la obra",
-      "BIM se utiliza únicamente en mantenimiento"
-    ],
-    "correctAnswer": 1,
-    "explanation": "BIM puede aportar valor en múltiples fases del ciclo de vida del activo."
-  },
-  {
-    "id": "BIM-160",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué es un caso de uso BIM?",
-    "options": [
-      "Una aplicación concreta",
-      "Una aplicación del proceso BIM para alcanzar un objetivo y resultado definidos",
-      "Un tipo de archivo IFC",
-      "Una reunión de coordinación"
-    ],
-    "correctAnswer": 1,
-    "explanation": "Un caso de uso describe para qué se emplea BIM, qué información necesita y qué beneficio persigue."
-  },
-  {
-    "id": "BIM-161",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué papel tiene la clasificación de elementos?",
-    "options": [
-      "Organizar objetos mediante códigos y conceptos comunes",
-      "Aumentar el detalle geométrico",
-      "Eliminar propiedades",
-      "Sustituir el modelo federado"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los sistemas de clasificación facilitan identificación, agrupación, búsqueda e intercambio coherente."
-  },
-  {
-    "id": "BIM-162",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué significa interoperabilidad?",
-    "options": [
-      "La obligación de usar el mismo software",
-      "La capacidad de distintos sistemas para intercambiar y utilizar información",
-      "La creación de imágenes fotorrealistas",
-      "La duplicación automática de archivos"
-    ],
-    "correctAnswer": 1,
-    "explanation": "La interoperabilidad permite que herramientas diferentes compartan e interpreten información de manera útil."
-  },
-  {
-    "id": "BIM-163",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué es un gemelo digital en términos generales?",
-    "options": [
-      "Una copia idéntica de un archivo CAD",
-      "Una representación digital conectada con datos o comportamiento de un activo",
-      "Dos modelos IFC unidos",
-      "Un render del proyecto"
-    ],
-    "correctAnswer": 1,
-    "explanation": "Un gemelo digital integra información digital y datos del activo para apoyar análisis y decisiones."
-  },
-  {
-    "id": "BIM-164",
-    "category": "Fundamentos BIM",
-    "question": "¿Cuál es la relación correcta entre BIM y el software?",
-    "options": [
-      "BIM es una única aplicación",
-      "BIM es una metodología apoyada por diferentes herramientas",
-      "BIM solo funciona con software gratuito",
-      "BIM es exclusivamente un formato"
-    ],
-    "correctAnswer": 1,
-    "explanation": "BIM no es un producto único; sus procesos pueden apoyarse en múltiples herramientas y estándares."
-  },
-  {
-    "id": "BIM-165",
-    "category": "Fundamentos BIM",
-    "question": "¿Qué función tiene la validación de un modelo?",
-    "options": [
-      "Comprobar que la información satisface requisitos definidos",
-      "Aumentar automáticamente el LOD",
-      "Eliminar la revisión humana",
-      "Convertir cualquier modelo a IFC"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Validar consiste en comprobar geometría, datos y reglas frente a criterios o requisitos establecidos."
-  },
-  {
-    "id": "BIM-166",
-    "category": "Fundamentos BIM",
-    "question": "¿Por qué es importante definir el propósito de la información?",
-    "options": [
-      "Para determinar qué información se necesita y cómo se utilizará",
-      "Para escoger siempre el archivo más grande",
-      "Para evitar responsabilidades",
-      "Para eliminar los intercambios"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El propósito orienta el nivel de información, los métodos de producción y los criterios de aceptación."
-  },
-  {
-    "id": "BIM-167",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta detectar interferencias antes de la construcción?",
-    "options": [
-      "Reduce retrabajos y cambios en obra",
-      "Elimina la coordinación",
-      "Aumenta la fragmentación",
-      "Sustituye el control de calidad"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Resolver interferencias en fases tempranas reduce cambios costosos durante la ejecución."
-  },
-  {
-    "id": "BIM-168",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM mejorar las mediciones?",
-    "options": [
-      "Extrayendo cantidades de información estructurada del modelo",
-      "Impidiendo actualizar el presupuesto",
-      "Eliminando la clasificación",
-      "Usando únicamente imágenes"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Las cantidades vinculadas al modelo pueden actualizarse y trazarse con mayor consistencia."
-  },
-  {
-    "id": "BIM-169",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio ofrece la simulación 4D?",
-    "options": [
-      "Visualizar la secuencia constructiva y conflictos temporales",
-      "Calcular automáticamente cualquier estructura",
-      "Sustituir el contrato",
-      "Eliminar actividades del programa"
-    ],
-    "correctAnswer": 0,
-    "explanation": "4D relaciona actividades con componentes y permite comunicar y analizar la secuencia prevista."
-  },
-  {
-    "id": "BIM-170",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo ayuda BIM a comparar alternativas de diseño?",
-    "options": [
-      "Permite evaluar escenarios con información coherente",
-      "Impide modificar el diseño",
-      "Obliga a elegir la opción más barata",
-      "Elimina los requisitos del cliente"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los modelos permiten comparar alternativas frente a criterios de coste, plazo, desempeño y uso."
-  },
-  {
-    "id": "BIM-171",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué ventaja aporta un modelo de información durante la operación?",
-    "options": [
-      "Acceso estructurado a datos de equipos y mantenimiento",
-      "Elimina la necesidad de inspecciones",
-      "Garantiza que nunca habrá averías",
-      "Sustituye al personal de operación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La información validada ayuda a localizar equipos, consultar propiedades y planificar mantenimiento."
-  },
-  {
-    "id": "BIM-172",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta la visualización 3D a participantes no técnicos?",
-    "options": [
-      "Facilita comprender propuestas espaciales",
-      "Elimina las decisiones del cliente",
-      "Sustituye toda documentación contractual",
-      "Evita definir requisitos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La visualización mejora la comprensión y comunicación de propuestas complejas."
-  },
-  {
-    "id": "BIM-173",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM contribuir a la sostenibilidad?",
-    "options": [
-      "Apoyando análisis de alternativas, materiales y rendimiento",
-      "Garantizando automáticamente una certificación",
-      "Eliminando todo consumo energético",
-      "Sustituyendo la evaluación ambiental"
-    ],
-    "correctAnswer": 0,
-    "explanation": "BIM proporciona geometría y datos para evaluar rendimiento y comparar decisiones."
-  },
-  {
-    "id": "BIM-174",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué ventaja aporta una fuente coordinada de información?",
-    "options": [
-      "Reduce duplicidades y decisiones basadas en versiones incorrectas",
-      "Evita cualquier revisión",
-      "Elimina la autoría",
-      "Impide compartir información"
-    ],
-    "correctAnswer": 0,
-    "explanation": "El control de versiones y la coordinación reducen errores derivados de información inconsistente."
-  },
-  {
-    "id": "BIM-175",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM apoyar la prefabricación?",
-    "options": [
-      "Proporcionando información coordinada y precisa para fabricar y montar",
-      "Eliminando tolerancias",
-      "Sustituyendo la logística",
-      "Impidiendo cambios de diseño"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La prefabricación se beneficia de modelos coordinados, detalle adecuado y planificación de montaje."
-  },
-  {
-    "id": "BIM-176",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta vincular costes al modelo?",
-    "options": [
-      "Analizar el impacto económico de cambios de diseño",
-      "Fijar costes sin mediciones",
-      "Eliminar la validación del presupuesto",
-      "Evitar clasificar elementos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La vinculación 5D facilita actualizar cantidades y evaluar cómo los cambios afectan al presupuesto."
-  },
-  {
-    "id": "BIM-177",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM reducir errores de interpretación?",
-    "options": [
-      "Mediante información visual y alfanumérica coordinada",
-      "Eliminando toda documentación",
-      "Usando solo modelos nativos",
-      "Evitando revisiones"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La combinación de visualización y datos estructurados mejora la claridad de la información."
-  },
-  {
-    "id": "BIM-178",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta la planificación logística basada en modelos?",
-    "options": [
-      "Permite estudiar accesos, acopios, maquinaria y zonas de seguridad",
-      "Elimina la necesidad de planificación",
-      "Garantiza que no habrá incidentes",
-      "Sustituye la dirección de obra"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los modelos pueden apoyar el análisis espacial y temporal de la logística de obra."
-  },
-  {
-    "id": "BIM-179",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM mejorar la comunicación con el cliente?",
-    "options": [
-      "Mostrando alternativas y consecuencias de forma comprensible",
-      "Eliminando sus requisitos",
-      "Restringiendo la información",
-      "Sustituyendo las aprobaciones"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La visualización y los datos ayudan a explicar opciones y facilitar decisiones informadas."
-  },
-  {
-    "id": "BIM-180",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio ofrece la trazabilidad de cambios?",
-    "options": [
-      "Permite conocer revisiones, responsables y evolución de la información",
-      "Evita guardar versiones",
-      "Elimina la necesidad de aprobar",
-      "Impide comparar propuestas"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La trazabilidad facilita auditoría, coordinación y control de decisiones."
-  },
-  {
-    "id": "BIM-181",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM apoyar el control de calidad?",
-    "options": [
-      "Facilitando comprobaciones frente a requisitos y reglas",
-      "Eliminando inspecciones automáticamente",
-      "Sustituyendo todos los procedimientos",
-      "Ocultando incidencias"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los datos estructurados permiten realizar controles manuales y automatizados más consistentes."
-  },
-  {
-    "id": "BIM-182",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué ventaja aporta integrar requisitos operacionales desde el diseño?",
-    "options": [
-      "Mejora la utilidad de la información para operación y mantenimiento",
-      "Elimina el AIM",
-      "Impide cambios posteriores",
-      "Reduce siempre la inversión inicial"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Considerar operación desde fases tempranas mejora la entrega y el valor del activo durante su uso."
-  },
-  {
-    "id": "BIM-183",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM reducir el riesgo de usar información obsoleta?",
-    "options": [
-      "Mediante control de estados, revisiones y versiones",
-      "Eliminando el historial",
-      "Copiando archivos en correos",
-      "Usando nombres genéricos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La gestión controlada de información facilita identificar qué versión está vigente."
-  },
-  {
-    "id": "BIM-184",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta la coordinación interdisciplinar?",
-    "options": [
-      "Detecta incompatibilidades antes y mejora la integración del diseño",
-      "Elimina todas las reuniones",
-      "Transfiere toda responsabilidad",
-      "Obliga a usar una sola herramienta"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La coordinación temprana reduce conflictos entre arquitectura, estructuras e instalaciones."
-  },
-  {
-    "id": "BIM-185",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM apoyar la estimación de plazos?",
-    "options": [
-      "Relacionando actividades con componentes y cantidades",
-      "Sustituyendo el programa contractual",
-      "Eliminando recursos",
-      "Usando únicamente renders"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La relación entre modelo y planificación permite analizar duraciones, secuencias y dependencias."
-  },
-  {
-    "id": "BIM-186",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta la extracción automatizada de cantidades?",
-    "options": [
-      "Mayor rapidez y consistencia si el modelo está correctamente estructurado",
-      "Garantía de presupuesto exacto sin revisión",
-      "Eliminación de clasificaciones",
-      "Independencia total de la calidad del modelo"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La automatización mejora eficiencia, pero depende de modelado, clasificación y reglas correctas."
-  },
-  {
-    "id": "BIM-187",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo ayuda BIM en rehabilitación o reforma?",
-    "options": [
-      "Facilita integrar información existente y evaluar intervenciones",
-      "Elimina la necesidad de levantamientos",
-      "Garantiza conocer elementos ocultos",
-      "Sustituye las inspecciones del edificio"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Un modelo del estado existente puede apoyar análisis, coordinación y planificación de intervenciones."
-  },
-  {
-    "id": "BIM-188",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué ventaja ofrece el escaneo láser combinado con BIM?",
-    "options": [
-      "Capturar condiciones existentes y compararlas con el modelo",
-      "Eliminar todos los errores de medición",
-      "Crear automáticamente todos los datos del activo",
-      "Sustituir cualquier validación"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Las nubes de puntos ayudan a documentar geometría existente y verificar desviaciones."
-  },
-  {
-    "id": "BIM-189",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM apoyar la gestión de espacios?",
-    "options": [
-      "Relacionando áreas, usos, ocupación y requisitos",
-      "Eliminando la necesidad de planos",
-      "Sustituyendo toda gestión inmobiliaria",
-      "Impidiendo cambios de uso"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La información espacial puede apoyar planificación, ocupación y gestión de instalaciones."
-  },
-  {
-    "id": "BIM-190",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta BIM a la seguridad y salud?",
-    "options": [
-      "Permite visualizar riesgos y planificar medidas preventivas",
-      "Garantiza que no habrá accidentes",
-      "Elimina al coordinador de seguridad",
-      "Sustituye la normativa aplicable"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La simulación y visualización ayudan a identificar riesgos y comunicar medidas, sin sustituir la gestión preventiva."
-  },
-  {
-    "id": "BIM-191",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM mejorar la entrega al operador?",
-    "options": [
-      "Estructurando y validando información relevante del activo",
-      "Entregando todos los archivos sin filtrar",
-      "Eliminando manuales",
-      "Sustituyendo el mantenimiento preventivo"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Una entrega orientada a requisitos operacionales facilita el uso posterior de la información."
-  },
-  {
-    "id": "BIM-192",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué ventaja aporta vincular documentación a objetos del modelo?",
-    "options": [
-      "Facilita localizar fichas, manuales y certificados relacionados",
-      "Elimina el control documental",
-      "Impide actualizar documentos",
-      "Sustituye el CDE"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los vínculos permiten acceder a documentación contextualizada desde elementos o sistemas."
-  },
-  {
-    "id": "BIM-193",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM favorecer la industrialización de la construcción?",
-    "options": [
-      "Apoyando estandarización, fabricación digital y montaje coordinado",
-      "Eliminando tolerancias de fabricación",
-      "Sustituyendo todos los oficios",
-      "Impidiendo soluciones personalizadas"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La información digital coordinada facilita procesos de fabricación y montaje más controlados."
-  },
-  {
-    "id": "BIM-194",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta analizar escenarios de mantenimiento?",
-    "options": [
-      "Comparar estrategias, frecuencias y efectos sobre el activo",
-      "Eliminar todas las averías",
-      "Sustituir datos reales",
-      "Evitar actualizar el AIM"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La información del activo puede apoyar decisiones sobre mantenimiento y renovación."
-  },
-  {
-    "id": "BIM-195",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM mejorar la transparencia del proyecto?",
-    "options": [
-      "Facilitando acceso controlado a información trazable y comprensible",
-      "Permitiendo cambiar datos sin registro",
-      "Eliminando responsabilidades",
-      "Usando archivos sin revisión"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La trazabilidad y los flujos controlados hacen más visibles el estado y la procedencia de la información."
-  },
-  {
-    "id": "BIM-196",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta la detección de desviaciones entre obra y modelo?",
-    "options": [
-      "Permite identificar diferencias y tomar acciones correctivas",
-      "Elimina la necesidad de tolerancias",
-      "Garantiza ejecución perfecta",
-      "Sustituye la supervisión"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La comparación con levantamientos o datos de obra ayuda a controlar lo ejecutado."
-  },
-  {
-    "id": "BIM-197",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM apoyar decisiones sobre el ciclo de vida?",
-    "options": [
-      "Integrando información de inversión, operación, mantenimiento y renovación",
-      "Considerando solo el coste inicial",
-      "Eliminando datos de operación",
-      "Sustituyendo la estrategia del activo"
-    ],
-    "correctAnswer": 0,
-    "explanation": "La visión de ciclo de vida permite evaluar decisiones más allá del coste inicial."
-  },
-  {
-    "id": "BIM-198",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué ventaja aporta un entorno colaborativo bien gestionado?",
-    "options": [
-      "Información más accesible, controlada y oportuna para los participantes autorizados",
-      "Acceso sin restricciones para cualquier persona",
-      "Eliminación de revisiones",
-      "Duplicación automática de archivos"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Un entorno colaborativo facilita intercambio controlado y reduce pérdidas de información."
-  },
-  {
-    "id": "BIM-199",
-    "category": "Beneficios de BIM",
-    "question": "¿Cómo puede BIM apoyar una mejor toma de decisiones?",
-    "options": [
-      "Proporcionando información contextualizada y escenarios comparables",
-      "Eliminando la necesidad de criterios",
-      "Garantizando una única solución válida",
-      "Sustituyendo a los responsables"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Los modelos y datos ayudan a comprender consecuencias, pero la decisión sigue requiriendo criterios y responsables."
-  },
-  {
-    "id": "BIM-200",
-    "category": "Beneficios de BIM",
-    "question": "¿Qué beneficio aporta reutilizar información entre fases?",
-    "options": [
-      "Reduce la recreación de datos y mejora la continuidad informativa",
-      "Impide actualizar la información",
-      "Elimina la validación en cada fase",
-      "Obliga a conservar todos los datos sin filtrar"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Reutilizar información validada reduce duplicidad, aunque debe revisarse su adecuación al nuevo propósito."
+    "correctAnswer": 2,
+    "explanation": "Según el material de examen, la respuesta correcta es: esencial para garantizar que son efectivas y que están actualizadas..",
+    "verified": true
   }
 ]
 
